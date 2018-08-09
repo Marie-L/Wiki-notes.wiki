@@ -18,6 +18,7 @@ So it will allow the dev to target this particular block for customisation (simi
 
 ### Template Directories
 Its good practice to separate the templates into different directories
+also its good practice to use the comments in each file
 
 Nodes Patterns
 
