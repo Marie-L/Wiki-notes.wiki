@@ -9,3 +9,7 @@ services.yml provides configuration for drupal. by default twig doesn't allow co
     debug:true 
 
 this will allow us to do so
+
+this command moves the directory from one location to another 
+
+    sudo mv russell ~/apps/drupal/htdocs/themes/custom/
