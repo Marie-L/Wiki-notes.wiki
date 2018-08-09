@@ -4,6 +4,8 @@
 
 copying default.service.yml and renaming it to services.yml
 
-services.yml provides configuration for drupal. by default twig doesn't allow comments so by entering and setting 
-     debug:true 
+services.yml provides configuration for drupal. by default twig doesn't allow comments so by entering and setting
+ 
+    debug:true 
+
 this will allow us to do so
