@@ -12,6 +12,12 @@ Naming conventions
 
 ....
 
+Drupal needs the naming conventions to look for the right template, so for example it will look for a block based on the naming convention.
+
+So it will allow the dev to target this particular block for customisation. 
+
+
+
 Nodes Patterns
 
 node--[type|nodeid]--[viewmode].html.twig
