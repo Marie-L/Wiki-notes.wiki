@@ -16,7 +16,8 @@ Drupal needs the naming conventions to look for the right template, so for examp
 
 So it will allow the dev to target this particular block for customisation (similar to how an ID is targeted in styling languages). 
 
-
+### Template Directories
+Its good practice to separate the templates into different directories
 
 Nodes Patterns
 
