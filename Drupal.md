@@ -32,5 +32,5 @@ to add a function to the second block
 
 to remove the number 2 in the block
 
-   {{label|trim|2}}
+    {{label|trim('2')}}
 
