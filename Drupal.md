@@ -26,5 +26,5 @@ node--[type|nodeid]--[viewmode].html.twig
 
 [Twig naming conventions](https://www.drupal.org/docs/8/theming/twig/twig-template-naming-conventions)
 
-Hook
-
+to add a function to the second block
+    <span>{{label|upper}}</span>
