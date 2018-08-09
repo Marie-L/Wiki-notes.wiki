@@ -1,4 +1,4 @@
-## # # Setting up drupal environment in AWS
+## Setting up drupal environment in AWS
 
     sudo cp default.services.yml services.yml
 
@@ -9,6 +9,8 @@ services.yml provides configuration for drupal. by default twig doesn't allow co
     debug:true 
 
 this will allow us to do so
+
+## Sub Theme
 
 this command moves the directory from one location to another 
 
