@@ -1,4 +1,5 @@
 Here I'll be documenting my progress on the Software Development Apprenticeship Level 4 City & Guilds
 
-[JavaScript](https://github.com/Marie-L/portfolio/wiki/JavaScript)
+[JavaScript](https://github.com/Marie-L/portfolio/wiki/JavaScript) 
+
 [Git](https://github.com/Marie-L/portfolio/wiki/Git)
