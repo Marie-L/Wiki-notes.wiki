@@ -36,3 +36,9 @@ to remove the number 2 in the block
 
     {{label|trim('2')}}
 
+example: renders a list of numbers (1,2,3)
+
+    {% for i in range (low=1,high=3)%}
+    {{i}}
+    {% endfor %}
+
