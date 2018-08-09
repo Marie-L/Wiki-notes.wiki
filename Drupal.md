@@ -43,3 +43,4 @@ example: renders a list of numbers (1,2,3)
     {{i}}
     {% endfor %}
 
+Drupal & Twig have different concepts regarding 'blocks'
