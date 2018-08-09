@@ -1,5 +1,6 @@
 Everything Drupal!!
 
+### Training session 09/08/18
 ## Theme Hook
 
 Using a Base theme and create a new sub-theme
