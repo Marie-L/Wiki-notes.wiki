@@ -16,3 +16,5 @@ Nodes Patterns
 
 node--[type|nodeid]--[viewmode].html.twig
 
+[Twig naming conventions](https://www.drupal.org/docs/8/theming/twig/twig-template-naming-conventions)
+
