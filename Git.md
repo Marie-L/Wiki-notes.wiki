@@ -12,6 +12,6 @@ this will allow us to do so
 
 ## Sub Theme
 
-this command moves the directory from one location to another 
+this command moves the directory from one location to another (the name of the sub theme is Russell)
 
     sudo mv russell ~/apps/drupal/htdocs/themes/custom/
