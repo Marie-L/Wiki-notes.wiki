@@ -10,3 +10,9 @@ Naming conventions
 
     block--[module]--[delta].html.twig
 
+....
+
+Nodes Patterns
+
+node--[type|nodeid]--[viewmode].html.twig
+
