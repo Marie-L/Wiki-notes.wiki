@@ -15,3 +15,18 @@ this will allow us to do so
 this command moves the directory from one location to another (the name of the sub theme is Russell)
 
     sudo mv russell ~/apps/drupal/htdocs/themes/custom/
+
+## Exporting a feature 
+
+administration > structure > features
+
+then find the type of feature for example : 'Entity - File', 'Entity - Node' etc
+
+then check the list of features nested within it.
+
+Find the name of the feature you're looking for and then check the state and click 'overridden' 
+
+then select 'recreate'
+
+then click 'download feature'
+
