@@ -24,3 +24,4 @@ OTHER FILES :
 /sites/all/modules/custom/corp_markup/theme/misc/social_media_share.tpl.php/social_media_share.tpl.php
 /sites/all/modules/custom/corp_markup/theme/sitewide/footer.tpl.php/footer.tpl.config.js
 /sites/all/modules/custom/corp_markup/corp_markup.module
+/sites/all/modules/custom/corp_sitewide/plugins/content_types/footer.inc
