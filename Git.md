@@ -1,32 +1,27 @@
-## Setting up drupal environment in AWS
+# Basics
 
-    sudo cp default.services.yml services.yml
+## Branch
 
-copying default.service.yml and renaming it to services.yml
+create new branch
 
-services.yml provides configuration for drupal. by default twig doesn't allow comments so by entering and setting
- 
-    debug:true 
+    $ git checkout -b <local_branch_name>
 
-this will allow us to do so
+delete branch
 
-## Sub Theme
+    $ git branch -d <local_branch_name>
 
-this command moves the directory from one location to another (the name of the sub theme is Russell)
 
-    sudo mv russell ~/apps/drupal/htdocs/themes/custom/
+display full list of git branches
 
-## Exporting a feature 
+    $ git branch -a
 
-administration > structure > features
+Push local branch 
 
-then find the type of feature for example : 'Entity - File', 'Entity - Node' etc
+    $ git push origin <local_branch_name>
 
-then check the list of features nested within it.
 
-Find the name of the feature you're looking for and then check the state and click 'overridden' 
 
-then select 'recreate'
 
-then click 'download feature'
 
+
+[Setting up Drupal environment in AWS](https://github.com/Marie-L/Intro/wiki/Setting-up-drupal-environment-in-AWS)
