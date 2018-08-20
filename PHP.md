@@ -1,3 +1,5 @@
+
+footer.tpl.php
      
      <ul class="nav-social__list">
           <?php foreach($variables['social'] as $item): ?>
