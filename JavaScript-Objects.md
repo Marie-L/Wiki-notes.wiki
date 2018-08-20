@@ -2,7 +2,7 @@ Objects are similar to variables, but instead they can contain many values. Each
 
     var car = {type:"Fiat", model:"500", color:"white"};
 
-In the Drupal codebase, footer.tpl.config.js it is necessary to edit the following object 
+In the Drupal codebase (footer.tpl.config.js) it's necessary to edit the following object :
 
     module.exports = {
       name: 'Footer',
