@@ -22,6 +22,6 @@ Push local branch
 
 
 
-
+## Other 
 
 [Setting up Drupal environment in AWS](https://github.com/Marie-L/Intro/wiki/Setting-up-drupal-environment-in-AWS)
