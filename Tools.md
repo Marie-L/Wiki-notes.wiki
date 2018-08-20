@@ -1,1 +1,1 @@
-lorem
+[Oh My Zsh](https://ohmyz.sh)
