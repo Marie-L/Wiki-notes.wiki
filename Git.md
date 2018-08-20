@@ -19,6 +19,12 @@ Push local branch
 
     $ git push origin <local_branch_name>
 
+History
+
+view the history
+
+$ git log
+
 
 
 
