@@ -6,6 +6,21 @@ move back one directory
 
     $ cd ..
 
+check status
+
+    $ git status
+
+to add updated files
+
+    $ git add <file_path>
+
+to check the differences between branches
+
+    $ git diff <branch_name> <other_branch_name>
+
+
+
+
 Update master branch
 
     $ git checkout master
