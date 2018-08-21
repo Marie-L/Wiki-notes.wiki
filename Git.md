@@ -26,7 +26,9 @@ view the history
 $ git log
 
 
+Switch branches
 
+    $ git checkout <local_branch_name>
 
 ## Other 
 
