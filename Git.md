@@ -1,5 +1,11 @@
 # Basics
 
+## General 
+
+move back one directory
+
+    $ cd ..
+
 ## Branch
 
 create new branch
