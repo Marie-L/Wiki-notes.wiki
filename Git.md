@@ -14,12 +14,29 @@ to add updated files
 
     $ git add <file_path>
 
+to save changes and add a comment
+
+    $ git commit -m "<first commit>"
+
+To show file the differences of files not yet staged
+
+    $ git diff
+
+To show differences between staged files and the last file version
+
+    $ git diff --staged
+
 to check the differences between branches
 
     $ git diff <branch_name> <other_branch_name>
 
+to see the history of activity/ git commands on that branch
 
+    $ history
 
+to see the last 10 commands
+
+    $ history 10
 
 Update master branch
 
@@ -37,6 +54,16 @@ NOTE:
 
 can be executed on any branch
 
+## Create repositories 
+
+to create a new repo
+
+    $ git init <project_name>
+
+to download an existing repo with it's version history
+
+    $ git clone <URL>
+
 ## Branch
 
 create new branch
@@ -52,11 +79,14 @@ display full list of git branches
 
     $ git branch -a
 
+to check current branch
+
+    $ git branch
+
 Push local branch 
 
     $ git push origin <local_branch_name>
 
-History
 
 view the history
 
