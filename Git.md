@@ -8,13 +8,13 @@ move back one directory
 
 Update master branch
 
-1)    $ git checkout master
+    $ git checkout master
 
-2)    $ git fetch origin - p
+    $ git fetch origin - p
 
-3)    $ git reset --hard origin/master
+    $ git reset --hard origin/master
 
-4)    $ git log
+    $ git log
 
 * NOTE: git fetch origin can be executed on any branch
 
