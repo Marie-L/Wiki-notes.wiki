@@ -23,7 +23,7 @@ History
 
 view the history
 
-$ git log
+    $ git log
 
 
 Switch branches
