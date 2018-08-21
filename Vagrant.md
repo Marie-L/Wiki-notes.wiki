@@ -5,3 +5,7 @@ To run the virtual machine, enter the drupal directory and run
 to stop the virtual machine, run
 
     $ vagrant halt
+
+to run Drush commands
+
+    $ vagrant ssh
