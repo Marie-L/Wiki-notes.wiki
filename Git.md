@@ -16,7 +16,11 @@ Update master branch
 
     $ git log
 
-NOTE: git fetch origin can be executed on any branch
+NOTE: 
+
+    $ git fetch origin 
+
+can be executed on any branch
 
 ## Branch
 
