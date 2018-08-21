@@ -6,6 +6,18 @@ move back one directory
 
     $ cd ..
 
+Update master branch
+
+1)    $ git checkout master
+
+2)    $ git fetch origin - p
+
+3)    $ git reset --hard origin/master
+
+4)    $ git log
+
+* NOTE: git fetch origin can be executed on any branch
+
 ## Branch
 
 create new branch
