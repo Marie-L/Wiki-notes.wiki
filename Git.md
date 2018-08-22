@@ -14,6 +14,10 @@ to add updated files
 
     $ git add <file_path>
 
+to undo git add and remove file from staging
+
+    $ git reset <file_path>
+
 to save changes and add a comment
 
     $ git commit -m "<first commit>"
