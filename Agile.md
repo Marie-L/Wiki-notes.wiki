@@ -17,3 +17,5 @@ self organising multi disciplinary team
 
 ## User Story Mapping
 personas
+
+for the exercise the personas are Nerds, stakeholders and staff
