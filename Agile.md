@@ -11,4 +11,5 @@ the agile expert responsible for removing blockers
 self organising multi disciplinary team
 
 
-
+### Velocity
+[agile velocity ](https://www.agilealliance.org/glossary/velocity/)
