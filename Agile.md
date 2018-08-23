@@ -25,7 +25,7 @@ for the exercise the personas are Nerds, stakeholders and staff
 
 we were asked to brainstorm, the needs for each group and then the features that are needed for each need
 
-we got so many features that we needed to refine what we'll work on - Minimal Viable Product
+we got so many features that we needed to refine what we'll work on - **Minimal Viable Product**
 
 **release 1**
 
