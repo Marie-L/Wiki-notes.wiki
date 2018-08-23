@@ -1,3 +1,14 @@
-Scrum
+## Scrum Framework
+
+### Product owner/ product manager
+responsible for delivering a return on interest
+
+### Delivery manager (scrum master)
+the agile expert responsible for removing blockers
+
+
+### Team members
+self organising multi disciplinary team
+
 
 
