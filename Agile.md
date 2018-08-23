@@ -13,3 +13,7 @@ self organising multi disciplinary team
 
 ### Velocity
 [agile velocity ](https://www.agilealliance.org/glossary/velocity/)
+
+
+## User Story Mapping
+personas
