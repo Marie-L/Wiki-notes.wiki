@@ -1,0 +1,1 @@
+ECMAScript can be defined as the specification for defining a general purpose language 
