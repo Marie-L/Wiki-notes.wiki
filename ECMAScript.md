@@ -6,9 +6,6 @@ The following keywords provide **Block Scope Variables** (and constants).
     
     let
 
-Before ECMAS2015
-Variables declared inside a function (locally) have what is described as **Function Scope** .Local variables can be accessed ONLY inside the function.
-
 Global Scope
 
 Block scope
