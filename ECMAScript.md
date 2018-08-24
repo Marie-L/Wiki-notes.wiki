@@ -2,6 +2,8 @@ ECMAScript can be defined as the specification for defining a general purpose la
 
 ## ECMAScript 5
 
+The following keywords provide **Block Scope Variables** (and constants). Variables declared inside a function (locally) have what is described as **Function Scope** .
+    
     let
 
     const
