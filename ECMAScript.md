@@ -2,5 +2,9 @@ ECMAScript can be defined as the specification for defining a general purpose la
 
 ## ECMAScript 5
 
+    let
+
+    const
+
 
 ## ECMAScript 6
