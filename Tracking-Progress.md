@@ -1,6 +1,6 @@
 Here I'll be documenting my progress on the Software Development Apprenticeship Level 4 City & Guilds
 
-![](https://giphy.com/gifs/r6d8xkfkZo6HK/html5)
+![gif](https://giphy.com/gifs/r6d8xkfkZo6HK/html5)
 
 [JavaScript](https://github.com/Marie-L/portfolio/wiki/JavaScript) 
 
