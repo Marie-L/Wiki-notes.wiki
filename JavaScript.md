@@ -2,4 +2,4 @@
 
 [Objects](https://github.com/Marie-L/Intro/wiki/Objects)
 
-https://github.com/Marie-L/Intro/wiki/Functions
+[Functions](https://github.com/Marie-L/Intro/wiki/Functions)
