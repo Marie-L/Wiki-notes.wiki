@@ -1,0 +1,1 @@
+The concept of variable scope means that the variable is controlled depending on the location that the variable is declared
