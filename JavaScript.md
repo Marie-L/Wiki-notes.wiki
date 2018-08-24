@@ -5,3 +5,5 @@
 [Functions](https://github.com/Marie-L/Intro/wiki/Functions)
 
 [ECMAScript](https://github.com/Marie-L/Intro/wiki/ECMAScript)
+
+[Variable scope](https://github.com/Marie-L/Intro/wiki/Variable-Scope)
