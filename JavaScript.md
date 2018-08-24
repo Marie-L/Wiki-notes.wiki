@@ -3,3 +3,5 @@
 [Objects](https://github.com/Marie-L/Intro/wiki/Objects)
 
 [Functions](https://github.com/Marie-L/Intro/wiki/Functions)
+
+[ECMAScript](https://github.com/Marie-L/Intro/wiki/ECMAScript)
