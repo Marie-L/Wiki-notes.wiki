@@ -12,6 +12,15 @@ Common features in PHP scripts
 * **Conditional** statements are used to make decisions
 * **Loops** are used to perform repetitive tasks 
 
+PHP files must be stored inside the server root folder (the names can vary):
+
+* htdocs
+
+* www
+
+* wwwroot
+
+* public_html
 
 
 
