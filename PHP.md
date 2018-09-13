@@ -1,3 +1,19 @@
+## PHP: Hypertext Preprocessor
+
+### How PHP works
+when a user visits a dynamic site that built using PHP, the page sends a request to the server and then the server sends a request to the PHP Zend engine for processing. If there is a database the the Zend engine will send a request to it and this will process the results
+
+PHP  is an embedded language, so the code is embedded / mixed in HTML markup. PHP is a server side technology. after its been processed or parsed - it outputs only HTML and text.
+
+Common features in PHP scripts
+
+* **Variables** act as placeholders for unknown or changing values.
+* **Arrays** hold multiple values
+* **Conditional** statements are used to make decisions
+* **Loops** are used to perform repetitive tasks 
+
+
+
 
 FILE : footer.tpl.php
 /sites/all/modules/custom/corp_markup/theme/sitewide/footer.tpl.php/footer.tpl.php
