@@ -82,6 +82,39 @@ To add more values to the array, add an empty pair of square brackets after the 
 
 These two new elements have been added to the previous array.
 
+To access individual array elements:
+
+    echo $characters[1];
+
+**PHP functions**
+***
+    <?php
+    function hello(){
+    echo 'Hello, World !';
+    }
+    hello();
+    ?>
+
+**function arguments**
+
+information may be passed to functions through an argument list. The argument list is separated by commas ( comma delimited). The expressions are evaluated from left to right. Place the argument into a function by placing them into parentheses after the function name definition.
+
+There are two ways 
+
+1. passing by value - This is the default in php.
+The arguments value is not affected at all by the function outside of that function scope
+
+2. passing by reference - 
+the value of an argument, if modified on the outside of that function scope.
+
+
+ <?php
+    function hello($name){
+    echo "Hello, $name !";
+    }
+    hello();
+    ?>
+
 FILE : footer.tpl.php
 /sites/all/modules/custom/corp_markup/theme/sitewide/footer.tpl.php/footer.tpl.php
 
