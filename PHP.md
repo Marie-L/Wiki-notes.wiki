@@ -29,7 +29,7 @@ These two statements are used to display values in the browser. The main differe
 
 Echo can display a series of values separated by commas.
 
-    echo $number, '', $firstName;
+    echo $number, ' ', $firstName;
 
 Print can display only a single values
 
@@ -46,11 +46,28 @@ Displaying a value in a string (must use double quotation marks)
 
 **Concatenation**
 
-In programming this means to link in a chain or series. In PHP the concatenation operator is a . (dot)
+In programming this means to link in a chain or series. In PHP the concatenation operator is a . (dot). In the example below, I've added a literal space to separate the names.
 
     $fullName = $firstName . '' . $lastName;
     echo $fullName
 
+another way to create a space is : 
+
+    echo $fullName . '<br>';
+   
+combined concatenation operator is .=
+
+
+**Indexed array**
+
+arrays are similar to a list, but with values stored inside. You can't automatically convert an array to string in PHP.
+
+    $characters = array ('Arthur Dent', 'Ford Prefect','Zaphor Beeblebrox');
+    echo $characters;
+
+To inspect the elements inside the array, use:
+
+    print_r($characters);
 
 FILE : footer.tpl.php
 /sites/all/modules/custom/corp_markup/theme/sitewide/footer.tpl.php/footer.tpl.php
