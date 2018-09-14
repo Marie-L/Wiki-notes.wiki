@@ -38,6 +38,7 @@ Print can display only a single values
 Escape sequence
 
     $book = 'Hitchhiker\'s guide to the galaxy';
+    echo $book;
 
 FILE : footer.tpl.php
 /sites/all/modules/custom/corp_markup/theme/sitewide/footer.tpl.php/footer.tpl.php
