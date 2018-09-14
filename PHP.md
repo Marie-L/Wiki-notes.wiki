@@ -23,8 +23,14 @@ PHP files must be stored inside the server root folder (the names can vary):
 
 * public_html
 
+### Basics
 
+These two statements are used to display values in the browser. The main difference between them is that: 
 
+Echo can display a series of values separated by commas.
+    echo
+Print can display only a single values
+    print
 FILE : footer.tpl.php
 /sites/all/modules/custom/corp_markup/theme/sitewide/footer.tpl.php/footer.tpl.php
 
