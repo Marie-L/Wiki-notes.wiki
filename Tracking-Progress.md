@@ -2,7 +2,7 @@ Here I'll be documenting my progress on the Software Development Apprenticeship 
 
 ![gaming coder](https://media.giphy.com/media/r6d8xkfkZo6HK/giphy.gif)
 
-[CSS / SASS](https://github.com/Marie-L/Intro/wiki/CSS----SASS)
+[SASS](https://github.com/Marie-L/Intro/wiki/CSS----SASS)
 
 [JavaScript](https://github.com/Marie-L/portfolio/wiki/JavaScript) 
 
