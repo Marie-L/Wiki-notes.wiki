@@ -45,7 +45,9 @@ Displaying a value in a string (must use double quotation marks)
     echo "I love $book";
 
 
+Concatenation
 
+In programming this means to link in a chain or series 
 
 
 FILE : footer.tpl.php
