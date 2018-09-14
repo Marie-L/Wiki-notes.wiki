@@ -44,10 +44,12 @@ Displaying a value in a string (must use double quotation marks)
 
     echo "I love $book";
 
+**Concatenation**
 
-Concatenation
+In programming this means to link in a chain or series. In PHP the concatenation operator is a . (dot)
 
-In programming this means to link in a chain or series 
+    $fullName = $firstName . '' . $lastName;
+    echo $fullName
 
 
 FILE : footer.tpl.php
