@@ -8,6 +8,7 @@ PHP  is an embedded language, so the code is embedded / mixed in HTML markup. PH
 Common features in PHP scripts
 
 * **Variables** act as placeholders for unknown or changing values.
+[Variables documentation](http://php.net/manual/en/language.variables.php)
 * **Arrays** hold multiple values
 * **Conditional** statements are used to make decisions
 * **Loops** are used to perform repetitive tasks 
