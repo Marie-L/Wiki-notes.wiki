@@ -40,6 +40,14 @@ Escape sequence
     $book = 'Hitchhiker\'s guide to the galaxy';
     echo $book;
 
+Displaying a value in a string (must use double quotation marks)
+
+    echo "I love $book";
+
+
+
+
+
 FILE : footer.tpl.php
 /sites/all/modules/custom/corp_markup/theme/sitewide/footer.tpl.php/footer.tpl.php
 
