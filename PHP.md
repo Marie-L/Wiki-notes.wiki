@@ -60,7 +60,7 @@ combined concatenation operator is .=
 
 **Indexed array**
 
-arrays are similar to a list, but with values stored inside. You can't automatically convert an array to string in PHP.
+arrays are similar to a list, but with values stored inside. You can't automatically convert an array to string in PHP. For that reason, the following lines of code do not work.
 
     $characters = array ('Arthur Dent', 'Ford Prefect','Zaphor Beeblebrox');
     echo $characters;
@@ -68,6 +68,19 @@ arrays are similar to a list, but with values stored inside. You can't automatic
 To inspect the elements inside the array, use:
 
     print_r($characters);
+
+When you view the contents of an array, each element has an index number starting from 0. This number is known as an array index.
+
+Another way to write an array, similar to JavaScript, is using the square brackets:
+
+    $characters = ['Arthur Dent', 'Ford Prefect','Zaphor Beeblebrox'];
+   
+To add more values to the array, add an empty pair of square brackets after the variable name and assigning the value directly.
+
+    $characters[] = 'Marvin';
+    $characters[] = 'Slartibartfast';
+
+These two new elements have been added to the previous array.
 
 FILE : footer.tpl.php
 /sites/all/modules/custom/corp_markup/theme/sitewide/footer.tpl.php/footer.tpl.php
