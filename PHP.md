@@ -29,11 +29,11 @@ These two statements are used to display values in the browser. The main differe
 
 Echo can display a series of values separated by commas.
 
-    echo
+    echo $number, '', $firstName;
 
 Print can display only a single values
 
-    print
+    print $number;
 
 FILE : footer.tpl.php
 /sites/all/modules/custom/corp_markup/theme/sitewide/footer.tpl.php/footer.tpl.php
