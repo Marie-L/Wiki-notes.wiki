@@ -35,7 +35,7 @@ Print can display only a single values
 
     print $number;
 
-Escape sequence
+Escape sequence [docs](http://php.net/manual/en/regexp.reference.escape.php)
 
     $book = 'Hitchhiker\'s guide to the galaxy';
     echo $book;
