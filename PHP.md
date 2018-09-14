@@ -108,7 +108,7 @@ The arguments value is not affected at all by the function outside of that funct
 the value of an argument, if modified on the outside of that function scope.
 
 
- <?php
+    <?php
     function hello($name){
     echo "Hello, $name !";
     }
