@@ -101,19 +101,19 @@ information may be passed to functions through an argument list. The argument li
 
 There are two ways 
 
-1. passing by value - This is the default in php.
+passing by value - This is the default in php.
 The arguments value is not affected at all by the function outside of that function scope
 
-2. passing by reference - 
+passing by reference - 
 the value of an argument, if modified on the outside of that function scope.
 
-    function hello($name){
+   function hello($name){
 
-    echo "Hello, $name!";
+   echo "Hello, $name!";
 
-    }
+   }
 
-    hello();
+   hello();
     
 
 
