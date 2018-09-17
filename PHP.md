@@ -88,12 +88,12 @@ To access individual array elements:
 
 **PHP functions**
 ***
-    <?php
-    function hello(){
-    echo 'Hello, World !';
-    }
-    hello();
-    ?>
+     <?php
+     function hello(){
+     echo 'Hello, World !';
+     }
+     hello();
+     ?>
 
 **function arguments**
 
