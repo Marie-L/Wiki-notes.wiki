@@ -116,9 +116,6 @@ the value of an argument, if modified on the outside of that function scope.
     hello();
     
 
-
-***
-
 FILE : footer.tpl.php
 /sites/all/modules/custom/corp_markup/theme/sitewide/footer.tpl.php/footer.tpl.php
 
