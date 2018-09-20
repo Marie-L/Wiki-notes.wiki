@@ -15,4 +15,6 @@ The values in JavaScript can be divided into two categories:
 * JSON
 * Window
 * Document
-* <objects that you create>
+* objects that you create
+* arrays
+* functions
