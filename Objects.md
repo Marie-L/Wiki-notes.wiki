@@ -18,3 +18,8 @@ The values in JavaScript can be divided into two categories:
 * objects that you create
 * arrays
 * functions
+
+on occasions the following can be objects:
+* Numbers
+* Booleans
+* Strings
