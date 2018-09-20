@@ -10,9 +10,9 @@ The values in JavaScript can be divided into two categories:
 
 **Objects**
 
-Math
-Date
-JSON
-Window
-Document
-<objects that you create>
+* Math
+* Date
+* JSON
+* Window
+* Document
+* <objects that you create>
