@@ -17,7 +17,7 @@ there is a key that label's the components of the element . In order to fix this
 **Identify areas to learn:**
 
 * JavaScript Coordinates [coordinates](https://javascript.info/coordinates#getCoords)
-* HTMLCollection
+* HTMLCollection [html collections](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCollection)
 * Javascript Objects
 * if/ conditional statements
 * scrollTop API
