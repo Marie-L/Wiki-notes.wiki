@@ -20,4 +20,4 @@ there is a key that label's the components of the element . In order to fix this
 * HTMLCollection [html collections](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCollection)
 * Javascript Objects
 * if/ conditional statements
-* scrollTop API
+* scrollTop API [jQuery docs](https://api.jquery.com/scrollTop/)
