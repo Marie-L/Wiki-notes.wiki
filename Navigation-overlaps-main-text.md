@@ -16,8 +16,8 @@ there is a key that label's the components of the element . In order to fix this
 
 **Identify areas to learn:**
 
-JavaScript Coordinates
-HTMLCollection
-Javascript Objects
-if/ conditional statements
-scrollTop API
+* JavaScript Coordinates [coordinates](https://javascript.info/coordinates#getCoords)
+* HTMLCollection
+* Javascript Objects
+* if/ conditional statements
+* scrollTop API
