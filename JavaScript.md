@@ -7,3 +7,5 @@
 [ECMAScript](https://github.com/Marie-L/Intro/wiki/ECMAScript)
 
 [Variable scope](https://github.com/Marie-L/Intro/wiki/Variable-Scope)
+
+[Data Types](https://github.com/Marie-L/Intro/wiki/Data-types)
