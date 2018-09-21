@@ -1,7 +1,5 @@
 Here I'll be documenting my progress on the Software Development Apprenticeship Level 4 City & Guilds
 
-![gaming coder](https://media.giphy.com/media/r6d8xkfkZo6HK/giphy.gif)
-
 [SASS](https://github.com/Marie-L/Intro/wiki/CSS----SASS)
 
 [JavaScript](https://github.com/Marie-L/portfolio/wiki/JavaScript) 
@@ -17,3 +15,5 @@ Here I'll be documenting my progress on the Software Development Apprenticeship 
 [Tools](https://github.com/Marie-L/Intro/wiki/Tools)
 
 [Problem Based Learning](https://github.com/Marie-L/Intro/wiki/Problem-based-learning)
+
+![gaming coder](https://media.giphy.com/media/r6d8xkfkZo6HK/giphy.gif)
