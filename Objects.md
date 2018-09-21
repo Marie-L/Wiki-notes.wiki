@@ -1,3 +1,5 @@
+In JavaScript, and object can be described as standalone entity with properties and type. 
+
 The values in JavaScript can be divided into two categories:
 
 **Primitive**
