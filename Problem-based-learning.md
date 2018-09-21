@@ -1,1 +1,1 @@
-lorem
+[Navigation overlaps main text](https://github.com/Marie-L/Intro/wiki/JS-exercises)
