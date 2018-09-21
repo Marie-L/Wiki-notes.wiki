@@ -21,7 +21,7 @@ there is a key that label's the components of the element . In order to fix this
 * Javascript Objects
 * if/ conditional statements
 * scrollTop API [jQuery docs](https://api.jquery.com/scrollTop/)
-
+* window.addEventListener('scroll', function)...
 **Learn/ Practice:**
 
 **Implement:**
