@@ -15,3 +15,5 @@ Here I'll be documenting my progress on the Software Development Apprenticeship 
 [Agile](https://github.com/Marie-L/Intro/wiki/Agile)
 
 [Tools](https://github.com/Marie-L/Intro/wiki/Tools)
+
+[Problem Based Learning](https://github.com/Marie-L/Intro/wiki/Problem-based-learning)
