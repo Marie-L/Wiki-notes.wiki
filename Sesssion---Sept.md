@@ -111,5 +111,27 @@ in progress
 the cataloguing is done, the indexing is fully populated
 managed mostly by devs with pm
 
+src > pipeline > elastic search > API
+
+digitisation at wellcome:
+in house photographers who photograph items and we need to be able to process
+
+GOOBI
+digitisation workflow manager. a photographer uploads the images to goodbi and the rhiana adds metadata and then the goobi spits aout goobi and metadata. this needs to be archived
+
+the archival service, so basically the content goes in and out comes and S3 bucket of assets and a DB of metadata. someone whos looking at the site can quierey the databases
+
+
+the way it works
+goobi creates a bagit , and then posts doobi uploads everything to a S3 bucket and makes a post/ingest to an API controlled by the team
+
+post > ingest > archivist > makes two back ups of the bag> so we know they are safely protected > unzip and verify ( this contains a manifest a list of everything thats in the archive, so you can verify that the archive is correct to use it) > registrar ( makes sure that the bagit file is correct and is backed up) > storage manifest (our own description of the files that we'd like to create, so we know what we've got)
+ this is called a micro services application
+
+transform in the json transforms it into a different blob of json
+DDS
+DLCS
+digerati built this
+
 
 Polyglot development
