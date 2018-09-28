@@ -14,6 +14,8 @@ Here I'll be documenting my progress on the Software Development Apprenticeship 
 
 [Tools](https://github.com/Marie-L/Intro/wiki/Tools)
 
+[Shadowing](https://github.com/Marie-L/Intro/wiki/Shadowing-Sessions)
+
 [Problem Based Learning](https://github.com/Marie-L/Intro/wiki/Problem-based-learning)
 
 ![gaming coder](https://media.giphy.com/media/r6d8xkfkZo6HK/giphy.gif)
