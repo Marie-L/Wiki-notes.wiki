@@ -1,6 +1,9 @@
-check inboxes
+Day starts with checking correspondences
 
+## Github board 
 uses projects on github to create project boards
+
+## Tasks to complete today
 
 merge conflicts - pull requests
 
@@ -19,11 +22,11 @@ so when you want to keep the change around but you dont want to get rid of it it
 
 to get it back run git stash pop
 
-docker
+## Docker
 
-its about packaging the site in a way that everyone has the same code and the same site.
+it's about packaging the site in a way that everyone has the same code and the same site. so for example it has all of the dependencies etc.
 
-the image is the base template. when you run the image that gives you the container!! you specify the image with a docker file. this has an series of instructions it ends with an ENDPOINT which gives the command that they need to run to start the template
+The docker image is the base template. When you run the image, that gives you the container!! you specify the image with a docker file. This has an series of instructions and it ends with an ENDPOINT which gives the command that they need to run to start the template. So each dev is given that command to 'activate'/ run their container
 
 have a repo of dockerfiles, which are pushed to docker hub which is a central repo
 
@@ -99,5 +102,14 @@ so it's deployed after using terraform
 ECS
 
 health checks are run when a new task definition is created. If the new one run correctly then the old ones are deleted
+
+
+## stand up
+
+in progress
+
+the cataloguing is done, the indexing is fully populated
+managed mostly by devs with pm
+
 
 Polyglot development
