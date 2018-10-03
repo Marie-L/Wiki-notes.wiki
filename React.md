@@ -18,3 +18,11 @@ to translate our JSX code into a regular Java Script.
 
 The compiler weaves to translate JSX code to JavaScript is called Babel and it will do a lot more than just translate our JSX syntax. It can translate features from later versions of JavaScript into a syntax compatible with older JavaScript engines.
 "
+
+## Build pipeline
+
+Usually it's necessary to use a build pipeline when developing a react app. This will consist of:
+
+* A package manager - NPM 
+* A bundler - Webpack
+* A compiler - Babel
