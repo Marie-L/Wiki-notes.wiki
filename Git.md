@@ -101,6 +101,10 @@ Switch branches
 
     $ git checkout <local_branch_name>
 
+Remove file from staging
+
+    $ git rm <file_name>
+
 ## Other 
 
 [Setting up Drupal environment in AWS](https://github.com/Marie-L/Intro/wiki/Setting-up-drupal-environment-in-AWS)
