@@ -23,6 +23,8 @@ Testing tools:
 
 ## Implement:
 
+/www/sites/all/themes/corp_base/assets/css/site/includes/icons/_mixins.scss
+
 the background-image and background-position properties must be changed from:
 
     @mixin iconTwitter ($color:$black) {
@@ -30,7 +32,7 @@ the background-image and background-position properties must be changed from:
         background-position: 0 0;
     }
 
-the sizing of the icons is controlled by these mixins, **$grid-typo-spacing-xs** and **$grid-typo-spacing-xs** :
+the sizing of the icons are controlled by these mixins, **$grid-typo-spacing-xs** and **$grid-typo-spacing-xs** :
 
 /www/sites/all/themes/corp_base/assets/css/site/includes/buttons/_social-media.scss
 
