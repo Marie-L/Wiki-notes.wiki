@@ -26,6 +26,8 @@ Testing tools:
 
 the sizing of the icons is controlled by these mixins, **$grid-typo-spacing-xs** and **$grid-typo-spacing-xs** :
 
+/www/sites/all/themes/corp_base/assets/css/site/includes/buttons/_social-media.scss
+
     .nav-social__icon {
         @include rem(height, $grid-typo-spacing-xs);
         @include rem(width, $grid-typo-spacing-xs);
