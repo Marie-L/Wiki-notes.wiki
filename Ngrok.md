@@ -16,7 +16,7 @@ This will create a URL, i need to use the http or https
     ngrok by @inconshreveable                                       (Ctrl+C to quit)
                                                                                 
     Session Status                online                                            
-    Account                       Marie-Louise Annan (Plan: Free)                   
+    Account                       <YOUR NAME> (Plan: Free)                   
     Version                       2.2.8                                             
     Region                        United States (us)                                
     Web Interface                 http://127.0.0.1:4040                             
