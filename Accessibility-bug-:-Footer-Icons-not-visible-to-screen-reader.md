@@ -23,6 +23,12 @@ Testing tools:
 
 ## Implement:
 
+the background-image and background-position properties must be changed from:
+
+    @mixin iconTwitter ($color:$black) {
+        background-image: url(data);
+        background-position: 0 0;
+    }
 
 the sizing of the icons is controlled by these mixins, **$grid-typo-spacing-xs** and **$grid-typo-spacing-xs** :
 
@@ -34,3 +40,4 @@ the sizing of the icons is controlled by these mixins, **$grid-typo-spacing-xs**
         display: block;
         margin: 0;
         overflow: hidden;
+
