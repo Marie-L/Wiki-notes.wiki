@@ -22,3 +22,13 @@ Testing tools:
 ## Learn/ Practice:
 
 ## Implement:
+
+
+the sizing of the icons is controlled by these mixins, **$grid-typo-spacing-xs** and **$grid-typo-spacing-xs** :
+
+    .nav-social__icon {
+        @include rem(height, $grid-typo-spacing-xs);
+        @include rem(width, $grid-typo-spacing-xs);
+        display: block;
+        margin: 0;
+        overflow: hidden;
