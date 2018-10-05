@@ -8,6 +8,9 @@ the markup can be found:
 the main styling can be found:
 /www/sites/all/themes/corp_base/assets/css/site/includes/_site-footer.scss
 
+the sass mixins can be found:
+/www/sites/all/themes/corp_base/assets/css/site/includes/icons/_mixins.scss
+
 ## Identify areas to learn:
 * HTML5 accessibility terms
 
