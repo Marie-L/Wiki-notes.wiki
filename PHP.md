@@ -86,6 +86,13 @@ To access individual array elements:
 
     echo $characters[1];
 
+## Implicit Boolean Values
+
+PHP regards the following as implicit false
+
+zero as a number or string (0, 0.0, '0')
+
+
 **PHP functions**
 ***
      <?php
