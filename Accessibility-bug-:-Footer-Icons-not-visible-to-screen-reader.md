@@ -17,7 +17,7 @@ the sass mixins can be found:
 
 Testing tools:
 * Browserstack
-* Ngrok
+* Ngrok [setting up ngrok](https://github.com/Marie-L/Intro/wiki/Ngrok)
 
 ## Learn/ Practice:
 
