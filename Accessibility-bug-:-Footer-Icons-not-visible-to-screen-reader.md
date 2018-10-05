@@ -21,7 +21,7 @@ Testing tools:
 
 ## Learn/ Practice:
 
-## Implement:
+## Implementation:
 
 /www/sites/all/themes/corp_base/assets/css/site/includes/icons/_mixins.scss
 
