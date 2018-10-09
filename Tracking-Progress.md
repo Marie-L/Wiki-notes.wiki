@@ -10,6 +10,8 @@ Here I'll be documenting my progress on the Software Development Apprenticeship 
 
 [PHP](https://github.com/Marie-L/Intro/wiki/PHP)
 
+[BASH](https://github.com/Marie-L/Intro/wiki/BASH-Scripting)
+
 [Agile](https://github.com/Marie-L/Intro/wiki/Agile)
 
 [Tools](https://github.com/Marie-L/Intro/wiki/Tools)
