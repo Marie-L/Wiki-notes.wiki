@@ -46,7 +46,7 @@ Update master branch
 
     $ git checkout master
 
-    $ git fetch origin - p
+    $ git fetch origin -p
 
     $ git reset --hard origin/master
 
