@@ -63,3 +63,30 @@ The base class or parent class would be the keys.
 The class instances or objects would be the different types of keys, so the properties would have arguments for the position, pitch/sound etc 
 
 OOP is much cleaner and maintainable way of programming. 60 years ago, only functions were written to perform tasks but now this new structure has improved the efficiency of programming.
+
+Examples of how to refactor classes
+
+    <?php
+    // Single Responsibility Principle Violation
+    class Report
+    {
+        public function getTitle()
+        {
+            return 'Report Title';
+        }
+        public function getDate()
+        {
+        return '2016-04-21';
+        }
+        public function getContents()
+        {
+            return [
+                'title' => $this->getTitle(),
+                'date' => $this->getDate(),
+            ];
+        }
+        public function formatJson()
+        {
+            return json_encode($this->getContents());
+        }
+    }
