@@ -66,8 +66,10 @@ OOP is much cleaner and maintainable way of programming. 60 years ago, only func
 
 Examples of how to refactor classes
 
+### Single Responsibility Principle Violation
+
     <?php
-    // Single Responsibility Principle Violation
+   
     class Report
     {
         public function getTitle()
@@ -90,3 +92,39 @@ Examples of how to refactor classes
             return json_encode($this->getContents());
         }
     }
+
+here you have the class Report which has the property declarations (in this case all four are public). The data is returned in a JSON file.
+
+Here is the refactored version:
+
+    // Refactored
+    class Report
+    {
+        public function getTitle()
+        {
+            return 'Report Title';
+        }
+        public function getDate()
+        {
+            return '2016-04-21';
+        }
+        public function getContents()
+        {
+            return [
+                'title' => $this->getTitle(),
+                'date' => $this->getDate(),
+            ];
+        }
+    }
+    interface ReportFormattable
+    {
+        public function format(Report $report);
+    }
+    class JsonReportFormatter implements ReportFormattable
+    {
+        public function format(Report $report)
+        {
+            return json_encode($report->getContents());
+        }
+    }
+ 
