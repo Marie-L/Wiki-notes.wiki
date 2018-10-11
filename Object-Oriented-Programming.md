@@ -55,3 +55,9 @@ An object in an instance of a class. The class doesn't exist until the an instan
  So for example
 
 ![peter's synth keyboard](https://github.com/RhodesPeter/keyboard/raw/master/assets/illustration-for-readme.png)
+
+In this synth keyboard app developed by Peter, if a I were to explain it's construction using classes then:
+
+The base class or parent class would be the keys. 
+
+The class instances or objects would be the different types of keys, so the properties would have arguments for the position, pitch/sound etc 
