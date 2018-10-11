@@ -37,3 +37,9 @@ Exercise
 
 declare the base class. Other classes can be declared within this with different values
 
+const SHAPE_TYPE = 1;
+
+protected means that the value cannot be changed
+
+private means that the value can be changed but it can't be accessed directly.
+
