@@ -43,3 +43,4 @@ protected means that the value cannot be changed
 
 private means that the value can be changed but it can't be accessed directly.
 
+interface is an abstract class....
