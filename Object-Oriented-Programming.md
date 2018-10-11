@@ -53,3 +53,5 @@ In an object oriented programming a class is like a template or/ boiler plate fo
 An object in an instance of a class. The class doesn't exist until the an instance or the object is created.
 
  So for example
+
+![peter's synth keyboard](https://github.com/RhodesPeter/keyboard/raw/master/assets/illustration-for-readme.png)
