@@ -25,3 +25,15 @@ Glossary
 **Property** - A property of a class that represents a value
 
 **Function** - Some logic that either modifies a property or returns some value
+
+Exercise
+
+## Create shape classes in PHP
+
+    <?php
+
+    //base class
+    class Shape {
+
+declare the base class. Other classes can be declared within this with different values
+
