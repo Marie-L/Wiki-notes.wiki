@@ -12,6 +12,8 @@ Here I'll be documenting my progress on the Software Development Apprenticeship 
 
 [BASH](https://github.com/Marie-L/Intro/wiki/BASH-Scripting)
 
+[Object oriented programming](https://github.com/Marie-L/Intro/wiki/Object-orientated-programming)
+
 [Agile](https://github.com/Marie-L/Intro/wiki/Agile)
 
 [Tools](https://github.com/Marie-L/Intro/wiki/Tools)
