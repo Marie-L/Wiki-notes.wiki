@@ -56,8 +56,10 @@ An object in an instance of a class. The class doesn't exist until the an instan
 
 ![peter's synth keyboard](https://github.com/RhodesPeter/keyboard/raw/master/assets/illustration-for-readme.png)
 
-In this synth keyboard app developed by Peter, if a I were to explain it's construction using classes then:
+In this synth keyboard app developed by Peter, if I were to explain it's construction using classes then:
 
 The base class or parent class would be the keys. 
 
 The class instances or objects would be the different types of keys, so the properties would have arguments for the position, pitch/sound etc 
+
+OOP is much cleaner and maintainable way of programming. 60 years ago, only functions were written to perform tasks but now this new structure has improved the efficiency of programming.
