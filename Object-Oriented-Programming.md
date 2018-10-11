@@ -44,3 +44,12 @@ protected means that the value cannot be changed
 private means that the value can be changed but it can't be accessed directly.
 
 interface is an abstract class....
+
+
+
+## Class
+
+In an object oriented programming a class is like a template or/ boiler plate for an object.
+An object in an instance of a class. The class doesn't exist until the an instance or the object is created.
+
+ So for example
