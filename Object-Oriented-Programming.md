@@ -130,3 +130,5 @@ Here is the refactored version:
  In this version the results are different. Rather than just producing a JSON file the interface.. 
 
 > which allows you to create code which specifies which methods a class must implement, without having to define how these methods are implemented 
+
+A method is a function within a class
