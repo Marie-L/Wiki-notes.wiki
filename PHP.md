@@ -150,6 +150,8 @@ php regards the following as implicitly false
 * NULL (including unset variables)
 * A simpleXML object created from empty tags
 
+Everything else is true.
+
 FILE : footer.tpl.php
 /sites/all/modules/custom/corp_markup/theme/sitewide/footer.tpl.php/footer.tpl.php
 
