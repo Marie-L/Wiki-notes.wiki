@@ -134,6 +134,12 @@ Ternary operators are used as a quick alternative for writing conditional statem
     $var = 'something else';
     }
 
+Isset
+
+A function which checks whether a variable exists. For example:
+
+    if (isset)
+
 FILE : footer.tpl.php
 /sites/all/modules/custom/corp_markup/theme/sitewide/footer.tpl.php/footer.tpl.php
 
