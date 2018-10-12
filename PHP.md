@@ -123,6 +123,17 @@ the value of an argument, if modified on the outside of that function scope.
     hello();
     
 
+## Ternary Operators
+
+Ternary operators are used as a quick alternative for writing conditional statements. The syntax is as follows:
+
+    $var = (condition) ? value if true : value if false;
+    if (condition is true) {
+    $var = 'this';
+    } else {
+    $var = 'something else';
+    }
+
 FILE : footer.tpl.php
 /sites/all/modules/custom/corp_markup/theme/sitewide/footer.tpl.php/footer.tpl.php
 
