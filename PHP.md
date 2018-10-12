@@ -140,6 +140,16 @@ A function which checks whether a variable exists. For example:
 
     if (isset)
 
+Implicit boolean values
+
+php regards the following as implicitly false
+
+* zero as a number or string (0,0.0,'0')
+* an empty string ('', "")
+* an empty array
+* NULL (including unset variables)
+* A simpleXML object created from empty tags
+
 FILE : footer.tpl.php
 /sites/all/modules/custom/corp_markup/theme/sitewide/footer.tpl.php/footer.tpl.php
 
