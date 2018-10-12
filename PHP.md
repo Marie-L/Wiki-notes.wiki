@@ -134,13 +134,13 @@ Ternary operators are used as a quick alternative for writing conditional statem
     $var = 'something else';
     }
 
-Isset
+## Isset
 
 A function which checks whether a variable exists. For example:
 
     if (isset)
 
-Implicit boolean values
+## Implicit boolean values
 
 php regards the following as implicitly false
 
