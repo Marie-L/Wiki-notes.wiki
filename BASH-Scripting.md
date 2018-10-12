@@ -27,7 +27,7 @@
 ## Common commands
 
 to check the speed of network connectivity 
-    ping <url>
+    ping <website url>
 
 to exit 
 control + C
