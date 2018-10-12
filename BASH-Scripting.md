@@ -27,6 +27,7 @@
 ## Common commands
 
 to check the speed of network connectivity 
+
     ping website-url
 
 to exit 
