@@ -23,3 +23,11 @@
 > While executing commands is essential, most of the power (and complexity) of shells is due to their embedded programming languages. Like any high-level language, the shell provides variables, flow control constructs, quoting, and functions.
 
 > Shells offer features geared specifically for interactive use rather than to augment the programming language. These interactive features include job control, command line editing, command history and aliases. Each of these features is described in this manual.
+
+## Common commands
+
+to check the speed of network connectivity 
+    ping <url>
+
+to exit 
+control + C
