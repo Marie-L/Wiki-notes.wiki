@@ -28,7 +28,7 @@
 
 to check the speed of network connectivity 
 
-    ping website-url
+    ping <website-url>
 
 to exit 
 control + C
