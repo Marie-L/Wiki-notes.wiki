@@ -30,4 +30,22 @@ www/sites/all/themes/corp_base/assets/css/site/includes/_include-list-highlight.
 
 **Learn/ Practice:**
 
+    jQuery(document).ready(function() {
+    var navOffset = jQuery("nav").offset().top;
+    //this variable keeps track of where the scrolling bar sits - top offset how far in pixels from the top of the 
+    page does the navigation bar sit
+
+    jQuery(window).scroll(function() {
+    var scrollPos = jQuery(window).scrollTop();
+    //this will return how far we've scrolled down from the top of the page 
+    jQuery(".status").html (scrollPos);
+  
+    if(scrollPos >= navOffset) {
+    jQuery("nav").addClass("fixed");
+    
+    } else {
+    jQuery ("nav").removeClass ("fixed");
+    }
+    });
+
 **Implement:**
