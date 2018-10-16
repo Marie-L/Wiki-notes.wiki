@@ -24,7 +24,7 @@ www/sites/all/themes/corp_base/assets/css/site/includes/_include-list-highlight.
 * HTMLCollection [html collections](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCollection)
 * Javascript Objects
 * if/ conditional statements
-* scrollTop API [jQuery docs](https://api.jquery.com/scrollTop/)
+* jQuery scrollTop / method & API [jQuery docs](https://api.jquery.com/scrollTop/)
 * window.addEventListener('scroll', function)...
 * Programming logic
 
