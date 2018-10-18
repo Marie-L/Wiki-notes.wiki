@@ -170,7 +170,9 @@ Arithmetic Operators
 
 > Values stored by an object are referred to as the object's properties. You can think of a property as being the same as a variable except it applies to an object. If all that sounds a bit abstract, let's use a car as an example of an object. An important property of any car is its color, for example, you might have a red car, or it could be blue. Other important properties are the make of a car and the number of miles on the clock.
 
-> All cars share similar properties but each car is unique. Similarly, each object that you create from a PHP class is unique. Methods dictate what an object can do. In the case of a car, accelerate is a useful method. Although all cars can accelerate, they operate independently of each other. In programming terms, you create an instance of a class or instantiate an object. This simply involves using the class' constructor method with the new operator and storing the object in a variable.
+> All cars share similar properties but each car is unique. Similarly, each object that you create from a PHP class is unique. Methods dictate what an object can do. In the case of a car, accelerate is a useful method. Although all cars can accelerate, they operate independently of each other. 
+
+**> In programming terms, you create an instance of a class or instantiate an object. This simply involves using the class' constructor method with the new operator and storing the object in a variable.**
 
 FILE : footer.tpl.php
 /sites/all/modules/custom/corp_markup/theme/sitewide/footer.tpl.php/footer.tpl.php
