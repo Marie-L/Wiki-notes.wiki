@@ -160,6 +160,18 @@ Arithmetic Operators
 
 > A callback is a function that's passed as an argument to another function to manipulate data on behalf of the main function.
 
+## PHP objects and Classes
+
+> So what are objects? An object is a data type that can store and manipulate values. You create an object from a class which defines what an object can do. A class is basically a collection of related functions and values packaged as a single unit that acts as a blueprint for creating new objects. PHP has many built-in classes such as the DateTime class for working with dates and time and Mysqli for connecting to a Mysqli database.
+
+> You can also create your own custom classes or use third party frameworks such as WordPress or Laravel to extend the functionality of PHP.
+
+> All classes have methods, most also have properties. An object can use methods defined by its class to perform pre-defined task. A method is exactly the same as a function, it's just given a different name when talking about objects and classes.
+
+> Values stored by an object are referred to as the object's properties. You can think of a property as being the same as a variable except it applies to an object. If all that sounds a bit abstract, let's use a car as an example of an object. An important property of any car is its color, for example, you might have a red car, or it could be blue. Other important properties are the make of a car and the number of miles on the clock.
+
+> All cars share similar properties but each car is unique. Similarly, each object that you create from a PHP class is unique. Methods dictate what an object can do. In the case of a car, accelerate is a useful method. Although all cars can accelerate, they operate independently of each other. In programming terms, you create an instance of a class or instantiate an object. This simply involves using the class' constructor method with the new operator and storing the object in a variable.
+
 FILE : footer.tpl.php
 /sites/all/modules/custom/corp_markup/theme/sitewide/footer.tpl.php/footer.tpl.php
 
