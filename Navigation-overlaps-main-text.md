@@ -55,3 +55,10 @@ these classes are added when it sticks (and are causing the problem). the first 
     .wt-grid-center 
     .wt-grid-section-center
 
+that didn't work so I added this variable in this file:
+
+/www/sites/all/themes/corp_base/assets/css/site/includes/_grid.scss
+
+    $grid-center-width-xxs: 220px;
+
+
