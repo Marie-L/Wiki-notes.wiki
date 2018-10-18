@@ -49,3 +49,9 @@ www/sites/all/themes/corp_base/assets/css/site/includes/_include-list-highlight.
     });
 
 **Implement:**
+
+these classes are added when it sticks (and are causing the problem). the first needs to be removed.
+
+    .wt-grid-center 
+    .wt-grid-section-center
+
