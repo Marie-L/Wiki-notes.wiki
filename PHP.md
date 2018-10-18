@@ -174,6 +174,9 @@ Arithmetic Operators
 
 **> In programming terms, you create an instance of a class or instantiate an object. This simply involves using the class' constructor method with the new operator and storing the object in a variable.**
 
+## Server-side includes
+
+
 FILE : footer.tpl.php
 /sites/all/modules/custom/corp_markup/theme/sitewide/footer.tpl.php/footer.tpl.php
 
