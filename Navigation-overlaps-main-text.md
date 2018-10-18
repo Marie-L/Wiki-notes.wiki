@@ -61,4 +61,4 @@ that didn't work so I added this variable in this file:
 
     $grid-center-width-xxs: 220px;
 
-
+this variable is being used in the class .wt-grid-center
