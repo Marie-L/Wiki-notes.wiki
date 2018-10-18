@@ -158,6 +158,8 @@ Arithmetic Operators
 
 > Some functions require what's known as a callback function to be passed to them as an argument. A callback is a user-defined function that manipulates the data and then passes it back to the main function. Because a callback is normally used only once, it's a good opportunity to use an anonymous function. 
 
+> A callback is a function that's passed as an argument to another function to manipulate data on behalf of the main function.
+
 FILE : footer.tpl.php
 /sites/all/modules/custom/corp_markup/theme/sitewide/footer.tpl.php/footer.tpl.php
 
