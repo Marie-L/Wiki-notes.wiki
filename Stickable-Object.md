@@ -6,14 +6,15 @@ Pair programming with Ellie
     /**
      * This object contains three functions per stickable object. The first key 'decideAction', is a function 
     which
- * determines what action we will take (stick/unstick/nothing). 'stick' and 'unstick' keys do exactly that - sticking and unsticking
- */
-const stickableToFunctionMap = {
-  /**
-   * HEADER WRAPPER
-   */
-  'header-wrapper': {
-    decideAction: (node, scrollTop) => {
+     * determines what action we will take (stick/unstick/nothing). 'stick' and 'unstick' keys do exactly that - 
+    sticking and unsticking
+     */
+    const stickableToFunctionMap = {
+     /**
+    * HEADER WRAPPER
+    */
+   'header-wrapper': {
+     decideAction: (node, scrollTop) => {
       let cssTop = ~~node.style['top'].replace('px', '') + ~~node.style['margin-top'].replace('px', '');
       if (shouldUnstick(node, scrollTop, cssTop)) {
         return 'unstick';
