@@ -11,17 +11,17 @@ Pair programming with Ellie
      */
     const stickableToFunctionMap = {
      /**
-    * HEADER WRAPPER
-    */
-   'header-wrapper': {
-     decideAction: (node, scrollTop) => {
-      let cssTop = ~~node.style['top'].replace('px', '') + ~~node.style['margin-top'].replace('px', '');
-      if (shouldUnstick(node, scrollTop, cssTop)) {
-        return 'unstick';
-      } else {
-        return shouldStick(node, scrollTop, cssTop) ? 'stick' : null;
-      }
-    },
+     * HEADER WRAPPER
+     */
+     'header-wrapper': {
+      decideAction: (node, scrollTop) => {
+       let cssTop = ~~node.style['top'].replace('px', '') + ~~node.style['margin-top'].replace('px', '');
+       if (shouldUnstick(node, scrollTop, cssTop)) {
+         return 'unstick';
+       } else {
+         return shouldStick(node, scrollTop, cssTop) ? 'stick' : null;
+       }
+     },
     stick: (node) => addClasses(node, ['wt-grid-main']),
     unstick: () => {}
   },
