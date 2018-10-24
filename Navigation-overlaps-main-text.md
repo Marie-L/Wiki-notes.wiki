@@ -62,3 +62,8 @@ that didn't work so I added this variable in this file:
     $grid-center-width-xxs: 220px;
 
 this variable is being used in the class .wt-grid-center
+
+This also didn't work. I didn't realise that this class was effecting the GRID!! AHHH !! so had to undo that. I ended up deleting both of the classes again. Now there is a problem with the responsiveness of the page so I will have to deal with this.
+
+my plan is to: change the scroll position where it becomes Sticky.
+also to change the styling so that it is responsive ( so adjust the padding or margins across different breakpoints).
