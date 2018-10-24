@@ -32,3 +32,7 @@ to check the speed of network connectivity
 
 to exit 
 control + C
+
+## Cheat Sheet
+
+[Bash Cheat sheet](https://learncodethehardway.org/unix/bash_cheat_sheet.pdf)
