@@ -105,6 +105,10 @@ Remove file from staging
 
     $ git rm <file_name>
 
+## Remove node modules from staging
+
+    $ git rm -r --cached node_modules/
+
 ## Cheat Sheet
 
 [Git Cheat Sheet](https://services.github.com/on-demand/downloads/github-git-cheat-sheet/)
