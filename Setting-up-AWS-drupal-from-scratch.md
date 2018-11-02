@@ -1,3 +1,6 @@
+
+[WIP POST]
+
 create an aws account
 
 login using root credentials
