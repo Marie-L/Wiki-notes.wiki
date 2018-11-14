@@ -10,7 +10,9 @@ Everything Drupal!!
 Request a copy of the database
 Once you receive it, save a copy for database locally in your drupal file system.
 Go to vagrant terminal using following command vagrant ssh
-Run following command to import database mysql -uroot -proot drupal < /drupal_file_system_path/your_database.sql
+Run following command to import database 
+
+    $ mysql -uroot -proot drupal < /drupal_file_system_path/your_database.sql
 
 so in the case of 14th nov:
 
