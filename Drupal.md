@@ -5,3 +5,13 @@ Everything Drupal!!
 [Twig](https://github.com/Marie-L/Intro/wiki/Twig)
 
 
+## Importing or updating database
+
+Request a copy of the database
+Once you receive it, save a copy for database locally in your drupal file system.
+Go to vagrant terminal using following command vagrant ssh
+Run following command to import database mysql -uroot -proot drupal < /drupal_file_system_path/your_database.sql
+
+so in the case of 14th nov:
+
+    $ mysql -uroot -proot drupal < var/www/corporate/www/mariadb-init/corpdb081118.sql
