@@ -21,3 +21,15 @@ Once you receive it, save a copy for database locally in your drupal file system
 so in the case of 14th nov:
 
     $ mysql -uroot -proot drupal < var/www/corporate/www/mariadb-init/corpdb081118.sql
+
+## Creating a new admin account using one time log in
+
+run this command inside the drupal vm :
+
+    $ drush uli
+
+then run but copy from user to your local site URL:
+
+http://default/user/reset/1/1542213062/V9RBeawoSy9wbQY62Rd1pLco3JmhkAxc959CfUYGawA/login
+
+    /user/reset/1/1542213062/V9RBeawoSy9wbQY62Rd1pLco3JmhkAxc959CfUYGawA/login
