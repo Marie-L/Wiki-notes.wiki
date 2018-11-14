@@ -10,7 +10,7 @@ Everything Drupal!!
 Request a copy of the database
 Once you receive it, save a copy for database locally in your drupal file system (local site folder).
 
-1. Go to vagrant terminal using following command
+1. Go to vagrant terminal (virtual machine) using following command
 
     $ vagrant ssh
 
