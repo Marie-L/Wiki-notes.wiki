@@ -4,6 +4,7 @@ Everything Drupal!!
 
 [Twig](https://github.com/Marie-L/Intro/wiki/Twig)
 
+[challenge](https://github.com/Marie-L/Intro/wiki/Drupal-challenge-:-Learn-about-templates-and-exporting-features)
 
 ## Importing or updating database
 
