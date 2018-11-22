@@ -1,0 +1,1 @@
+An array is a data type in javascript - can group data in a sequence...a sequence collection of data - can be referred to as list-li
