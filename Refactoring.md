@@ -1,0 +1,1 @@
+To refactor mean to change the way that the code is written with out changing it's how it behaves or what is is supposed to do.
