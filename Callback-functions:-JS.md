@@ -12,3 +12,5 @@
     }
 
     executeCallback(sayHello);
+
+sayHello is now stored in the callback variable, in the scope of the executeCallback function. Then, it's invoked.
