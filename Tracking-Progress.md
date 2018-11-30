@@ -22,4 +22,6 @@ Here I'll be documenting my progress on the Software Development Apprenticeship 
 
 [Problem Based Learning](https://github.com/Marie-L/Intro/wiki/Problem-based-learning)
 
+[Navigating the code base](https://github.com/Marie-L/Intro/wiki/Navigating-the-code-base)
+
 ![gaming coder](https://media.giphy.com/media/r6d8xkfkZo6HK/giphy.gif)
