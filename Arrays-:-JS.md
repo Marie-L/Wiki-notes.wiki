@@ -12,6 +12,8 @@ JavaScript uses integers called indices to identify the position The first item 
 
 when you use the array.map method you are using it to map each element of an array in to something else. For example a strings, objects etc.
 
+> The Map object holds key-value pairs and remembers the original insertion order of the keys. Any value (both objects and primitive values) may be used as either a key or a value.
+
 ## String.prototype.split()
 
 > The split() method splits a String object into an array of strings by separating the string into substrings, using a specified separator string to determine where to make each split.
