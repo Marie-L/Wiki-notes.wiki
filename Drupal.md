@@ -37,4 +37,9 @@ http://default/user/reset/1/1542213062/V9RBeawoSy9wbQY62Rd1pLco3JmhkAxc959CfUYGa
 
 ## Revert changes in the UI
 
-Go to **features**, the click the type of of content so for example **Entity - Node, Entity - Paragraph**... and then got to then check the **state**, look for your page (**landing page** for example) and see it's been **overidden** then select this, go to **view** and then click **revert changes**
+1. Go to **features** 
+1. then click the type of of content so for example **Entity - Node, Entity - Paragraph**... 
+1. and then got to then check the **state**, look for your page (**landing page** for example) click it
+1. and see it's been **overidden** then select this
+1. go to **view** 
+1. and then click **revert changes**
