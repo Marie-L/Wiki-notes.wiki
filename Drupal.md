@@ -6,6 +6,8 @@ Everything Drupal!!
 
 [challenge](https://github.com/Marie-L/Intro/wiki/Drupal-challenge-:-Learn-about-templates-and-exporting-features)
 
+[Exporting Features](https://github.com/Marie-L/Intro/wiki/Drupal-challenge-:-Learn-about-templates-and-exporting-features)
+
 ## Importing or updating database
 
 Request a copy of the database
