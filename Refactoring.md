@@ -7,6 +7,11 @@ This is when re-used classes are put together in order to achieve a desired beha
 
 This is a custom class that I've added during the refactoring process. The existing ones are as follows:
 
+    .promo__list 
+
+    .link--list  
+
+    .link--standalone
 
 
     .link--lg {
@@ -17,3 +22,5 @@ This is a custom class that I've added during the refactoring process. The exist
       padding: 10px 0; // suggestion: one class
       text-align: left;
       }
+
+
