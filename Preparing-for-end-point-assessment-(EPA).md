@@ -11,7 +11,7 @@ assessment for knowledge module 1
 
 ### Elements of EPA
 
-Summative Portfolio
-Employee Reference (manager, mentors - can be more than one)
-Synoptic Project 
-Interview 
+* Summative Portfolio
+* Employee Reference (manager, mentors - can be more than one)
+* Synoptic Project 
+* Interview 
