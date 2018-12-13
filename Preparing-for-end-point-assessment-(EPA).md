@@ -15,3 +15,23 @@ assessment for knowledge module 1
 * Employee Reference (manager, mentors - can be more than one)
 * Synoptic Project 
 * Interview 
+
+### Building an Evidence Portfolio
+* Pick your best work
+* A portfolio that covers all the competencies
+* Ensure the portfolio covers The Occupational Brief
+* Show work that demonstrates extended competencies..
+
+Evidence statements
+
+Evidence statements are 'stories' of how you have carried out significant pieces of work 'tasks'
+
+Evidence should be;
+* Valid
+* Authentic
+* Current
+* Sufficient
+Evidence should also be consistent
+
+Statements should include...
+
