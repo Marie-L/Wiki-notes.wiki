@@ -35,3 +35,27 @@ Evidence should also be consistent
 
 Statements should include...
 
+
+### Evidence Examples
+
+Reflective account
+* Recordings
+* - audio
+* - video
+* - screen
+
+Documentation
+* reports
+* emails (screenshots)
+* instant messaging (screenshots)
+* presentations (with speaker notes)
+* spreadsheets
+
+Feedback from others - the more the better of each section
+
+Websites, etc
+_Must be accessible to the assessor (standalone_)
+
+
+
+
