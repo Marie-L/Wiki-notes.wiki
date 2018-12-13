@@ -57,6 +57,14 @@ Websites, etc
 
 _Must be accessible to the assessor (standalone_)
 
+Statement Structure
+
+Beginning
+* task
+* plan
+* selection
+* justification
+
 
 
 
