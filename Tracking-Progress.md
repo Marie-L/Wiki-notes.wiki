@@ -24,4 +24,6 @@ Here I'll be documenting my progress on the Software Development Apprenticeship 
 
 [Navigating the code base](https://github.com/Marie-L/Intro/wiki/Navigating-the-code-base)
 
+[EPA](https://github.com/Marie-L/Intro/wiki/Preparing-for-end-point-assessment-(EPA))
+
 ![gaming coder](https://media.giphy.com/media/r6d8xkfkZo6HK/giphy.gif)
