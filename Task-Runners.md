@@ -3,6 +3,7 @@ A task runner is an automated way of performing tasks over and over again.
 Common software development tasks include
 * running test suites
 * Compiling sass and or Javascript etc files
+* install files or modules
 * starting a web server
 * starting a worker ( can send out notifications or emails) 
 * starting a watcher (to watch for errors in the code)
