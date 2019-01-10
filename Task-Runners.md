@@ -40,7 +40,23 @@ can also be ran as
 
     npm test
 
+### Creating an built-in task
+
+using Mocha javascript testing framework as an example - to run mocha, go to the `node_modules` directory. There's a `.bin` hidden directory
+
+    node_modules/.bin/mocha
+
+inside there are command line executables like Mocha. type the command above and it runs the test.
+
+Or you can update the `scripts` object in the `package.json` file with the Mocha command
+
+    "scripts" : {
+                 "test" : "mocha"
+                },
+
 
 * Arbitrary 
 
-These are custom task that you've named yourself which require NPMs `run` command
+These are custom tasks that you've named yourself which require NPMs `run` command
+
+### Creating an arbitrary task
