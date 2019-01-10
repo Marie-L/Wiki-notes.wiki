@@ -17,7 +17,7 @@ These are especially good for complex projects.
 
 * NPM 
 
-Is quick to set up and is perhaps the most popular out of the three. 
+Is quick to set up and is perhaps the most popular out of the three. It can run any binary or command line application.
 
 NPM tasks are called scripts which are added to the scripts property in a `package.json` file
 
@@ -54,9 +54,9 @@ Or you can update the `scripts` object in the `package.json` file with the Mocha
                  "test" : "mocha"
                 },
 
+run it by typing `npm run test` or 'npm test`
 
 * Arbitrary 
 
 These are custom tasks that you've named yourself which require NPMs `run` command
 
-### Creating an arbitrary task
