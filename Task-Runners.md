@@ -24,3 +24,22 @@ NPM tasks are called scripts which are added to the scripts property in a `packa
                  "<name>" : "<command>"
                  ...
                 },
+
+Tests are nested inside the scripts property and are given a name and command. This is executed in the command line when the task is run.
+
+## Types of NPM tasks 
+
+* Built in
+
+these tasks **do not** require the `run` command. An example of this is `test`. So
+
+    npm run test
+
+can also be ran as
+
+    npm test
+
+
+* Arbitrary 
+
+These are custom task that you've named yourself which require NPMs `run` command
