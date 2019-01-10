@@ -19,3 +19,8 @@ These are especially good for complex projects.
 Is quick to set up and is perhaps the most popular out of the three. 
 
 NPM tasks are called scripts which are added to the scripts property in a `package.json` file
+
+    "scripts" : {
+                 "<name>" : "<command>"
+                 ...
+                },
