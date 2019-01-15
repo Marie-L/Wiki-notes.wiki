@@ -9,4 +9,4 @@ implement plugins from .inc files.”
 
 the plugins are usually kept in here >
 
-`Sites/corporate/www/sites/all/modules/custom/<plugin_name>`
+`Sites/corporate/www/sites/all/modules/custom/< `plugin_name>` 
