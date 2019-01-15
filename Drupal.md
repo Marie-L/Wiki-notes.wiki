@@ -8,6 +8,8 @@ Everything Drupal!!
 
 [Exporting Features](https://github.com/Marie-L/Intro/wiki/Drupal-challenge-:-Learn-about-templates-and-exporting-features)
 
+[drupal hooks](https://github.com/Marie-L/Intro/wiki/Drupal-hooks/_edit)
+
 ## Importing or updating database
 
 Request a copy of the database
