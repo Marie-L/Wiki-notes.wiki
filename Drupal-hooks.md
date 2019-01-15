@@ -6,3 +6,7 @@ Ctools is a
 
 “Tools to make it easy for modules to let other modules
 implement plugins from .inc files.”
+
+the plugins are usually kept in here >
+
+`/Users/annanm/Documents/Sites/corporate/www/sites/all/modules/custom/<plugin_name>`
