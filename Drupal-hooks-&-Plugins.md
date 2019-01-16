@@ -2,7 +2,7 @@ Drupal hooks are functions which are used to extend Drupal or it's core modules.
 
 Drupal comes with a list of hooks pre-prepared hooks to be used.
 
-## **Create a custom plugin **
+## Create a custom plugin 
 
 Ctools is a 
 
