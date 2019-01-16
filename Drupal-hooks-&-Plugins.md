@@ -27,3 +27,11 @@ and then
 and
 
 `/Sites/corporate/www/sites/all/modules/contrib/ctools/ctools_plugin_example/plugins`
+
+next steps: 
+
+create plugin folder with content type folder nested in - the plugin lives here
+
+then enable your module, the plugin will be customised. 
+
+then create a content type
