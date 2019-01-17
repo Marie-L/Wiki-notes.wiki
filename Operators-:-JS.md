@@ -23,4 +23,13 @@
 
 which means, which operator is executed first
 
+    var now = 2018;
+    var yearJohn = 1989;
+
+in this line the `- `gets executed first, then `>=` and then `=` is last.
+
+    var isFullAge = now - yearJohn >= fullAge; //true
+
+console.log(isFullAge);
+
 [operator precedence MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_Precedence)
