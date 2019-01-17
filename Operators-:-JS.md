@@ -33,6 +33,7 @@ in this line the `- `gets executed first, then `>=` and then `=` is last.
 console.log(isFullAge);
 
 in the line below the grouping `(`..`)` will take the highest precedent so will be executed first. 
+
     var average = (ageJohn + ageMark) / 2;
 
 
