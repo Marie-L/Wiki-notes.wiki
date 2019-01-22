@@ -46,11 +46,11 @@ the example below is an component with two links
 
 the component must be imported in order to be used in the site. So in the `index.js` add the necessary code:
 
-import ComponentName from '../components/ComponentName'
+    import ComponentName from '../components/ComponentName'
 
-export default () => (
-  <div>
-    <ComponentName />
-    <p>Hello Next.js</p>
-  </div>
-)
+    export default () => (
+      <div>
+        <ComponentName />
+        <p>Hello Next.js</p>
+      </div>
+    )
