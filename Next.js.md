@@ -23,6 +23,8 @@ when you click **back**, usually this is handled by  `next/link` instead of bein
 
 ### Creating a component
 
+the example below is an component with a link
+
 import Link from 'next/link'
 
 const linkStyle = {
@@ -40,4 +42,4 @@ const linkStyle = {
         </div>
     )
 
-    export default Header
+    export default ComponentName
