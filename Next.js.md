@@ -29,7 +29,7 @@ const linkStyle = {
   marginRight: 15
 }
 
-    const **ComponentName** = () => (
+    const ComponentName = () => (
         <div>
             <Link href="/">
               <a style={linkStyle}>Home</a>
@@ -38,6 +38,6 @@ const linkStyle = {
               <a style={linkStyle}>About</a>
             </Link>
         </div>
-   )
+    )
 
     export default Header
