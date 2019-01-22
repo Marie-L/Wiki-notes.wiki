@@ -25,11 +25,11 @@ when you click **back**, usually this is handled by  `next/link` instead of bein
 
 the example below is an component with a link
 
-import Link from 'next/link'
+    import Link from 'next/link'
 
-const linkStyle = {
-  marginRight: 15
-}
+    const linkStyle = {
+      marginRight: 15
+    }
 
     const ComponentName = () => (
         <div>
