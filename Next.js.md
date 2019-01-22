@@ -23,7 +23,7 @@ when you click **back**, usually this is handled by  `next/link` instead of bein
 
 ### Creating a component
 
-the example below is an component with a link
+the example below is an component with two links
 
     import Link from 'next/link'
 
