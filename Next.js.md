@@ -54,3 +54,17 @@ the component must be imported in order to be used in the site. So in the `index
         <p>Hello Next.js</p>
       </div>
     )
+
+### Query Parameters 
+The example below shows a URL with a query param at the end. It starts from `?` the name is `p` and the value is `1`
+
+`http://example.com/foo?p=1`
+
+the format of a query parameter is below
+
+`name=value` or in the case of the example `p=1`. The example below has a second query parameter. The first one is separated by using the `?` and the second using `&`.
+
+Query parameters are separate from the path in the sense that they can perform or have an effect on things like caching etc. but they are included in the whole URL when the server makes a request.
+
+
+`http://example.com/foo?p=1&g=neat`
