@@ -2,7 +2,7 @@ Learning Next.js using this tutorial :
 
 [Getting started with Next.js](https://nextjs.org/learn/)
 
-## Navigation
+## Routing
 
 To achieve client-side routing, use the `<link>`component which is part of the Link API. It's necessary to import `next/link` as `Link`. see the example below
 
