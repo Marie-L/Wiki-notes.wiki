@@ -20,6 +20,11 @@ To achieve client-side routing, use the `<link>`component which is part of the L
 
     export default Index
 
+### Client-Side History Support
+
+when you click **back**, usually this is handled by  `next/link` instead of being handled in the usual way `location.history`
+
+
 ## Shared components
 
 `<Header />`
@@ -76,10 +81,6 @@ the component must be imported in order to be used in the site. So in the `index
 > A higher-order component (HOC) is an advanced technique in React for reusing component logic. HOCs are not part of the React API, per se. They are a pattern that emerges from React’s compositional nature.
 
 > Concretely, a higher-order component is a function that takes a component and returns a new component
-
-### Client-Side History Support
-
-when you click **back**, usually this is handled by  `next/link` instead of being handled in the usual way `location.history`
 
 ### Query Parameters 
 The example below shows a URL with a query param at the end. It starts from `?` the name is `p` and the value is `1`
