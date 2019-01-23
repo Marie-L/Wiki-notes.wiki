@@ -4,21 +4,6 @@ Learning Next.js using this tutorial :
 
 
 
-
-### Styling a component
-
-`a style={{ fontSize: 20 }}`
-
-    <Link href="/about">
-      <a style={{ fontSize: 20 }}>About Page</a>
-    </Link>
-
-### Higher Order Component (HOC)
-
-> A higher-order component (HOC) is an advanced technique in React for reusing component logic. HOCs are not part of the React API, per se. They are a pattern that emerges from React’s compositional nature.
-
-> Concretely, a higher-order component is a function that takes a component and returns a new component
-
 ### Creating a component
 
 the example below is an component with two links
@@ -52,6 +37,21 @@ the component must be imported in order to be used in the site. So in the `index
         <p>Hello Next.js</p>
       </div>
     )
+
+
+### Styling a component
+
+`a style={{ fontSize: 20 }}`
+
+    <Link href="/about">
+      <a style={{ fontSize: 20 }}>About Page</a>
+    </Link>
+
+### Higher Order Component (HOC)
+
+> A higher-order component (HOC) is an advanced technique in React for reusing component logic. HOCs are not part of the React API, per se. They are a pattern that emerges from React’s compositional nature.
+
+> Concretely, a higher-order component is a function that takes a component and returns a new component
 
 ### Client-Side History Support
 
