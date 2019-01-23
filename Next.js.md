@@ -24,6 +24,14 @@ To achieve client-side routing, use the `<link>`component which is part of the L
 
 when you click **back**, usually this is handled by  `next/link` instead of being handled in the usual way `location.history`
 
+### Styling a Link
+
+`a style={{ fontSize: 20 }}`
+
+    <Link href="/about">
+      <a style={{ fontSize: 20 }}>About Page</a>
+    </Link>
+
 
 ## Shared components
 
@@ -67,14 +75,6 @@ the component must be imported in order to be used in the site. So in the `index
       </div>
     )
 
-
-### Styling a component
-
-`a style={{ fontSize: 20 }}`
-
-    <Link href="/about">
-      <a style={{ fontSize: 20 }}>About Page</a>
-    </Link>
 
 ### Higher Order Component (HOC)
 
