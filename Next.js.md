@@ -39,6 +39,41 @@ add the rule between `{{` and `}}`. Check the example below
 
 ## Shared components
 
+### Creating a component
+
+the example below is an component with two links
+
+    import Link from 'next/link'
+
+    const linkStyle = {
+      marginRight: 15
+    }
+
+    const ComponentName = () => (
+        <div>
+            <Link href="/">
+              <a style={linkStyle}>Home</a>
+            </Link>
+            <Link href="/about">
+              <a style={linkStyle}>About</a>
+            </Link>
+        </div>
+    )
+
+    export default ComponentName
+
+the component must be imported in order to be used in the site. So in the `index.js` add the necessary code:
+
+    import ComponentName from '../components/ComponentName'
+
+    export default () => (
+      <div>
+        <ComponentName />
+        <p>Hello Next.js</p>
+      </div>
+    )
+
+
 Create a `Header.js` component in the components directory and the use this tag : `<Header />` follow the example below in `index.js`:
 
     import Header from '../components/Header'
