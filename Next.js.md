@@ -39,7 +39,17 @@ add the rule between `{{` and `}}`. Check the example below
 
 ## Shared components
 
-`<Header />`
+Create a `Header.js` component in the components directory and the use this tag : `<Header />` follow the example below:
+
+    import Header from '../components/Header'
+
+    export default () => (
+      <div>
+        <Header />
+        <p>Hello Next.js</p>
+      </div>
+    )
+
 
 `<layout>`
 
