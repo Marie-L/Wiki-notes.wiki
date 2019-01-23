@@ -39,7 +39,7 @@ add the rule between `{{` and `}}`. Check the example below
 
 ## Shared components
 
-Create a `Header.js` component in the components directory and the use this tag : `<Header />` follow the example below:
+Create a `Header.js` component in the components directory and the use this tag : `<Header />` follow the example below in `index.js`:
 
     import Header from '../components/Header'
 
@@ -89,6 +89,26 @@ the component must be imported in order to be used in the site. So in the `index
       </div>
     )
 
+this header inside `header.js` component below includes a link too : 
+
+    import Link from 'next/link'
+
+    const linkStyle = {
+        marginRight: 15
+    }
+
+    const Header = () => (
+        <div>
+            <Link href="/">
+                <a style={linkStyle}>Home</a>
+            </Link>
+            <Link href="/about">
+                <a style={linkStyle}>About</a>
+            </Link>
+        </div>
+    )
+
+    export default Header
 
 ### Higher Order Component (HOC)
 
