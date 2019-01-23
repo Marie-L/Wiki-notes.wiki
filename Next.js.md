@@ -26,6 +26,8 @@ when you click **back**, usually this is handled by  `next/link` instead of bein
 
 ### Styling a Link
 
+add the rule between `{{` and `}}`. Check the example below
+
 `a style={{ fontSize: 20 }}`
 
     <Link href="/about">
