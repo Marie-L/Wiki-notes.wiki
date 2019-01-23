@@ -20,6 +20,8 @@ To achieve client-side routing, use the `<link>`component which is part of the L
 
     export default Index
 
+Link must be used within a `div` like any other component . However, there is one requirement for components placed inside a Link is that they should accept `onClick` prop.
+
 ### Client-Side History Support
 
 when you click **back**, usually this is handled by  `next/link` instead of being handled in the usual way `location.history`
