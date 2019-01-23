@@ -3,9 +3,7 @@ Learning Next.js using this tutorial :
 [Getting started with Next.js](https://nextjs.org/learn/)
 
 
-### Client-Side History Support
 
-when you click **back**, usually this is handled by  `next/link` instead of being handled in the usual way `location.history`
 
 ### Styling a component
 
@@ -54,6 +52,10 @@ the component must be imported in order to be used in the site. So in the `index
         <p>Hello Next.js</p>
       </div>
     )
+
+### Client-Side History Support
+
+when you click **back**, usually this is handled by  `next/link` instead of being handled in the usual way `location.history`
 
 ### Query Parameters 
 The example below shows a URL with a query param at the end. It starts from `?` the name is `p` and the value is `1`
