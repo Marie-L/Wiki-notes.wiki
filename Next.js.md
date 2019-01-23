@@ -18,7 +18,7 @@ To achieve client-side routing, use the `<link>`component which is part of the L
      </div>
     )
 
-export default Index
+    export default Index
 
 ## Shared components
 
