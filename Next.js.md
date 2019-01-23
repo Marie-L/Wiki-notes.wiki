@@ -2,9 +2,25 @@ Learning Next.js using this tutorial :
 
 [Getting started with Next.js](https://nextjs.org/learn/)
 
-## Shared components
+## Navigation
 
-`<link>`
+To achieve client-side routing, use the `<link>`component which is part of the Link API. It's necessary to import `next/link` as `Link`.
+
+    // This is the Link API
+    import Link from 'next/link'
+
+    const Index = () => (
+      <div>
+        <Link href="/about">
+          <a>About Page</a>
+        </Link>
+       <p>Hello Next.js</p>
+     </div>
+    )
+
+export default Index
+
+## Shared components
 
 `<Header />`
 
