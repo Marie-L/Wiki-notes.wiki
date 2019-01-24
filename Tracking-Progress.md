@@ -31,4 +31,6 @@ Here I'll be documenting my progress on the Software Development Apprenticeship 
 ## Apprenticeship Resources 
 
 [Apprenticeship standards](https://www.instituteforapprenticeships.org/apprenticeship-standards/software-developer/)
+
+
 ![gaming coder](https://media.giphy.com/media/r6d8xkfkZo6HK/giphy.gif)
