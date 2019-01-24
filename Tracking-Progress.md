@@ -12,6 +12,7 @@ Here I'll be documenting my progress on the Software Development Apprenticeship 
 
 ## Libraries 
 
+[Next.js](https://github.com/Marie-L/Intro/wiki/Next.js)
 
 ## Version Control
 
