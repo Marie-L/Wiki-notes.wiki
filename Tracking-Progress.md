@@ -32,12 +32,6 @@ Here I'll be documenting my progress on the Software Development Apprenticeship 
 
 [Agile](https://github.com/Marie-L/Intro/wiki/Agile)
 
-[Shadowing](https://github.com/Marie-L/Intro/wiki/Shadowing-Sessions)
-
-[Problem Based Learning](https://github.com/Marie-L/Intro/wiki/Problem-based-learning)
-
-[Navigating the code base](https://github.com/Marie-L/Intro/wiki/Navigating-the-code-base)
-
 ## Apprenticeship Resources 
 
 [Apprenticeship standards](https://www.instituteforapprenticeships.org/apprenticeship-standards/software-developer/)
@@ -45,6 +39,14 @@ Here I'll be documenting my progress on the Software Development Apprenticeship 
 [EPA : End Point Assessment](https://github.com/Marie-L/Intro/wiki/Preparing-for-end-point-assessment-(EPA))
 
 [Tools](https://github.com/Marie-L/Intro/wiki/Tools)
+
+## Other
+
+[Shadowing](https://github.com/Marie-L/Intro/wiki/Shadowing-Sessions)
+
+[Problem Based Learning](https://github.com/Marie-L/Intro/wiki/Problem-based-learning)
+
+[Navigating the code base](https://github.com/Marie-L/Intro/wiki/Navigating-the-code-base)
 
 
 ![gaming coder](https://media.giphy.com/media/r6d8xkfkZo6HK/giphy.gif)
