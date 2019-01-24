@@ -6,7 +6,11 @@ Here I'll be documenting my progress on the Software Development Apprenticeship 
 
 [HTML](https://github.com/Marie-L/Intro/wiki/HTML)
 
+## Version Control
+
 [Git](https://github.com/Marie-L/portfolio/wiki/Git)
+
+## Frameworks
 
 [Drupal](https://github.com/Marie-L/portfolio/wiki/Drupal)
 
