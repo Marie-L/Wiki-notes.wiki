@@ -28,4 +28,7 @@ Here I'll be documenting my progress on the Software Development Apprenticeship 
 
 [EPA : End Point Assessment](https://github.com/Marie-L/Intro/wiki/Preparing-for-end-point-assessment-(EPA))
 
+## Apprenticeship Resources 
+
+[Apprenticeship standards](https://www.instituteforapprenticeships.org/apprenticeship-standards/software-developer/)
 ![gaming coder](https://media.giphy.com/media/r6d8xkfkZo6HK/giphy.gif)
