@@ -1,10 +1,14 @@
 Here I'll be documenting my progress on the Software Development Apprenticeship Level 4 City & Guilds
 
+## Languages
+
 [SASS](https://github.com/Marie-L/Intro/wiki/CSS----SASS)
 
 [JavaScript](https://github.com/Marie-L/portfolio/wiki/JavaScript) 
 
 [HTML](https://github.com/Marie-L/Intro/wiki/HTML)
+
+[PHP](https://github.com/Marie-L/Intro/wiki/PHP)
 
 ## Version Control
 
@@ -14,7 +18,7 @@ Here I'll be documenting my progress on the Software Development Apprenticeship 
 
 [Drupal](https://github.com/Marie-L/portfolio/wiki/Drupal)
 
-[PHP](https://github.com/Marie-L/Intro/wiki/PHP)
+## Shell Scripting
 
 [BASH](https://github.com/Marie-L/Intro/wiki/BASH-Scripting)
 
