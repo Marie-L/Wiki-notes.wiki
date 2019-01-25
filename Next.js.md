@@ -202,6 +202,34 @@ This is an example the router's “query” object is used and as the query stri
 
  `title with props.router.query.title.`
 
+    import {withRouter} from 'next/router'
+    import Layout from '../components/MyLayout.js'
+
+    const Content = withRouter((props) => (
+      <div>
+        <h1>{props.router.query.title}</h1>
+        <p>This is the blog post content.</p>
+      </div>
+    ))
+
+    const Page = (props) => (
+        <Layout>
+          <Content />
+       </Layout>
+    )
+
+    export default Page
+
+### Clean URLs with Route Masking
+
+Route Masking
+
+Is unique to next.js. It works by showing a different URL on the browser than the actual URL that your app can see. So for example
+
+`<Link as={`/p/${props.id}`} href={`/post?title=${props.title}`}>`
+
+`<Link as=...>` is the mask 
+
 ### Higher Order Component (HOC)
 
 > A higher-order component (HOC) is an advanced technique in React for reusing component logic. HOCs are not part of the React API, per se. They are a pattern that emerges from React’s compositional nature.
