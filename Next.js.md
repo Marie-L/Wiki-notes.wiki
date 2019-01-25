@@ -127,11 +127,9 @@ Below is an example of a`<layout>`component:
 
     export default Layout
 
-### Higher Order Component (HOC)
+### Dynamic Pages
 
-> A higher-order component (HOC) is an advanced technique in React for reusing component logic. HOCs are not part of the React API, per se. They are a pattern that emerges from React’s compositional nature.
-
-> Concretely, a higher-order component is a function that takes a component and returns a new component
+Passing data via query strings 👇
 
 ### Query Parameters 
 The example below shows a URL with a query param at the end. It starts from `?` the name is `p` and the value is `1`
@@ -146,3 +144,12 @@ Query parameters are separate from the path in the sense that they can perform o
 
 
 `http://example.com/foo?p=1&g=neat`
+
+
+
+### Higher Order Component (HOC)
+
+> A higher-order component (HOC) is an advanced technique in React for reusing component logic. HOCs are not part of the React API, per se. They are a pattern that emerges from React’s compositional nature.
+
+> Concretely, a higher-order component is a function that takes a component and returns a new component
+
