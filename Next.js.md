@@ -69,7 +69,7 @@ below is an example of how to export the component
 
 
     AppRegistry.registerComponent('AwesomeProject', () => LotsOfGreetings);
-In the browser, the text **Hello ** and `name` or `Greeting name` will appear three times:
+In the browser, the text **Hello** + `name` or `Greeting name` will appear three times:
 
 **Hello Rexxar**
 
