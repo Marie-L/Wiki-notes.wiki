@@ -195,6 +195,13 @@ An example of using a query parameter string is `{`/post?title=${props.title}`}`
       </li>
     )
 
+
+The `withRouter` function needs to be imported from `next/router` which will input the Next.js router as a property
+ 
+This is an example the router's “query” object is used and as the query string params
+
+ `title with props.router.query.title.`
+
 ### Higher Order Component (HOC)
 
 > A higher-order component (HOC) is an advanced technique in React for reusing component logic. HOCs are not part of the React API, per se. They are a pattern that emerges from React’s compositional nature.
