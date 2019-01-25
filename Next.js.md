@@ -185,7 +185,15 @@ Query parameters are separate from the path in the sense that they can perform o
 
 `http://example.com/foo?p=1&g=neat`
 
+An example of using a query parameter string is `{`/post?title=${props.title}`}` or 👇
 
+    const PostLink = (props) => (
+      <li>
+        <Link href={`/post?title=${props.title}`}>
+          <a>{props.title}</a>
+        </Link>
+      </li>
+    )
 
 ### Higher Order Component (HOC)
 
