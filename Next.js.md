@@ -39,7 +39,7 @@ add the rule between `{{` and `}}`. Check the example below
 ## Props
 
 `props` are parameters or arguments which are used to customise components. For example,`this.props` will prefix the variable in the render function. In this case the variable in `name` 👇 
-`<Text>Hello {this.props.name}!</Text>'
+`<Text>Hello {this.props.name}!</Text>`
 
 the full component is below: 
 
