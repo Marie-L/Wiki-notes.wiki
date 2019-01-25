@@ -36,6 +36,44 @@ add the rule between `{{` and `}}`. Check the example below
       <a style={{ fontSize: 20 }}>About Page</a>
     </Link>
 
+## Props
+
+`props` are parameters or arguments which are used to customise components. For example,`this.props` will prefix the variable in the render function. In this case the variable in `name` 👇 
+`<Text>Hello {this.props.name}!</Text>'
+
+the full component is below: 
+
+    class Greeting extends Component {
+      render() {
+        return (
+          <View style={{alignItems: 'center'}}>
+            <Text>Hello {this.props.name}!</Text>
+          </View>
+        );
+      }
+    }
+
+below is an example of how to export the component
+
+    export default class LotsOfGreetings extends Component {
+      render() {
+        return (
+          <View style={{alignItems: 'center'}}>
+            <Greeting name='Rexxar' />
+            <Greeting name='Jaina' />
+            <Greeting name='Valeera' />
+          </View>
+        );
+      }
+    }
+
+
+    AppRegistry.registerComponent('AwesomeProject', () => LotsOfGreetings);
+In the browser, the text **Hello ** + `name` or `Greeting name` will appear three times:
+
+**Hello Rexxar**
+**Hello Jaina**
+**Hello Valeera**
 
 ## Shared components
 
