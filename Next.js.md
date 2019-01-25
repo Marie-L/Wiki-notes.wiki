@@ -230,6 +230,11 @@ Is unique to next.js. It works by showing a different URL on the browser than th
 
 `<Link as=...>` is the mask 
 
+## Server Side Support for Clean URLs
+
+the URL 'mask' rendered in the browser (which shows as http://localhost:3000/p/hello-nextjs )doesn't exist so when its reloaded an error is thrown. Server-side support is needed
+
+install Express and create `server.js`.
 ### Higher Order Component (HOC)
 
 > A higher-order component (HOC) is an advanced technique in React for reusing component logic. HOCs are not part of the React API, per se. They are a pattern that emerges from React’s compositional nature.
