@@ -110,22 +110,22 @@ this header inside `header.js` component below includes a link too :
 
 Below is an example of a`<layout>`component:
 
-import Header from './Header'
+    import Header from './Header'
 
-const layoutStyle = {
-  margin: 20,
-  padding: 20,
-  border: '1px solid #DDD'
-}
+    const layoutStyle = {
+      margin: 20,
+      padding: 20,
+      border: '1px solid #DDD'
+    }
 
-const Layout = (props) => (
-  <div style={layoutStyle}>
-    <Header />
-    {props.children}
-  </div>
-)
+    const Layout = (props) => (
+      <div style={layoutStyle}>
+        <Header />
+        {props.children}
+      </div>
+    )
 
-export default Layout
+    export default Layout
 
 ### Higher Order Component (HOC)
 
