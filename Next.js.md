@@ -108,7 +108,9 @@ this header inside `header.js` component below includes a link too :
 
     export default Header
 
-`<layout>`
+Below is an example of a`<layout>`component:
+
+
 
 ### Higher Order Component (HOC)
 
