@@ -12,9 +12,9 @@ Here I'll be documenting my progress on the Software Development Apprenticeship 
 
 ## Libraries 
 
-[React](https://github.com/Marie-L/Intro/wiki/React)
-
 [Next.js](https://github.com/Marie-L/Intro/wiki/Next.js)
+
+Three.js
 
 ## Version Control
 
@@ -23,6 +23,8 @@ Here I'll be documenting my progress on the Software Development Apprenticeship 
 ## Frameworks
 
 [Drupal](https://github.com/Marie-L/portfolio/wiki/Drupal)
+
+[React](https://github.com/Marie-L/Intro/wiki/React)
 
 ## Shell Scripting
 
