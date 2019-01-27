@@ -92,6 +92,9 @@ or
 
 will also display as a string
 
+## The Typeof Operator
+
+a unary operator that is placed before its single operand, which can be of any type. Its value is a string that specifies the exact type of the operand. So for example👇
 
 
 [Package.JSON](https://github.com/Marie-L/Intro/wiki/Package.json)
