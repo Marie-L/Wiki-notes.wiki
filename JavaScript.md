@@ -27,12 +27,18 @@ arithmetic operators
 
 ## Arithmetic Operators
 
-`*` **Multiplication**
+`*` **Multiplication** 
+
 `/` **Division**
+
 `%` **Modulo** - It returns the remainder after whole number division of the first operand by the second operand
+
 `+` **Addition** - can also concatenate string operands
+
 `-` **Subtraction**
+
 `++` **Increment** - adds 1 to..
+
 `--` **Decrement** - subtracts 1 to..
 
 ## Relational Operators
