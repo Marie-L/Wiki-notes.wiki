@@ -28,7 +28,7 @@ arithmetic operators
 ## Relational Operators
 
 Relational operators test for a relationship between two values then will return `true` or `false` depending on whether that relationship exists. They always evaluate to a **boolean value**.
-NOTE: string comparison is case sensitive and all **capital** ASCII are "less than" **lowercase** ASCII letters. For example `Zoo > aardvark'
+NOTE: string comparison is case sensitive and all **capital** ASCII are "less than" **lowercase** ASCII letters. For example `Zoo > aardvark`
 
 ### Comparison operators
 Test the relative order of their two operands (
