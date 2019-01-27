@@ -129,9 +129,9 @@ They are control statements which will execute or skip statements depending on t
 
 `if` acts as the fundamental control statement which allows JavaScript to execute statements conditionally. There are two forms:
 
-    if (expression)
-    statement 
-
+    if (expression){
+              statement 
+    }
 [Package.JSON](https://github.com/Marie-L/Intro/wiki/Package.json)
 
 [Objects](https://github.com/Marie-L/Intro/wiki/Objects)
