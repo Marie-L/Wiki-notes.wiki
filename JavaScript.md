@@ -14,7 +14,7 @@ It was developed in 10 days by Brendan Eich for netscape navigator, one of the f
 `var year`, `yearJohn`, `yearMark;`
 
 each variable needs to have a value assigned to it
-math operators
+arithmetic operators
 
     now = 2018;
     ageJohn = 28;
@@ -25,6 +25,16 @@ math operators
     console.log(now * 2);
     console.log(now / 10);
 
+## Relational Operators
+
+Less than `<`
+evaluates to `true` if its first operand is greater than its second operand; otherwise it evaluates to `false`
+
+Greater than `>`
+
+Less than or equal `<=`
+
+Greater than or equal `>=`
 
 ## Type conversion / coercion
 
