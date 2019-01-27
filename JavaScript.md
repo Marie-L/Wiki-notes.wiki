@@ -8,6 +8,24 @@ It was developed in 10 days by Brendan Eich for netscape navigator, one of the f
 
 > JavaScript is a multi-paradigm, dynamic language with types and operators, standard built-in objects, and methods. Its syntax is based on the Java and C languages — many structures from those languages apply to JavaScript as well. JavaScript supports object-oriented programming with object prototypes, instead of classes. JavaScript also supports functional programming — functions are objects, giving functions the capacity to hold executable code and be passed around like any other object.
 
+## Basic operators
+
+ you can declare all of the variables at the top and then don't have to reuse the var keyword
+`var year`, `yearJohn`, `yearMark;`
+
+each variable needs to have a value assigned to it
+math operators
+
+    now = 2018;
+    ageJohn = 28;
+    ageMark = 33;
+
+    console.log(ageJohn);
+    console.log(now + 2);
+    console.log(now * 2);
+    console.log(now / 10);
+
+
 ## Type conversion / coercion
 
 Javascript will convert the data type as it is needed so for example:
@@ -18,6 +36,19 @@ Javascript will convert the data type as it is needed so for example:
     console.log(firstName + ' ' + age);
 
 In the console, the `var age` is converted and the both will display as strings.
+
+or 
+
+    var job, isMarried;
+
+    job = 'teacher';
+    isMarried = false;
+
+    console.log(firstName + ' is a ' + age + 'year old' + job + '.Is he married?' + isMarried);
+
+will also display as a string
+
+
 
 [Package.JSON](https://github.com/Marie-L/Intro/wiki/Package.json)
 
