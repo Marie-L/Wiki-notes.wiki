@@ -96,11 +96,18 @@ will also display as a string
 
 a unary operator that is placed before its single operand, which can be of any type. Its value is a string that specifies the exact type of the operand. So for example👇
 
+    var ageJohn = 28, ageMark = 33;
+    var johnOlder = ageJohn < ageMark;
+
     console.log(typeof johnOlder);
     console.log(typeof ageJohn);
     console.log(typeof 'Mark is older than John');
-    var x;
-    console.log(typeof x);
+    
+
+the result for `typeof 'Mark is older than John` is ``string`
+the result for `typeof ageJohn` is `Number`
+the result for `typeof johnOlder` is `Boolean`
+
 
 [Package.JSON](https://github.com/Marie-L/Intro/wiki/Package.json)
 
