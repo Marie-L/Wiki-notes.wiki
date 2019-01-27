@@ -28,6 +28,7 @@ arithmetic operators
 ## Relational Operators
 
 Less than `<`
+
 evaluates to `true` if its first operand is greater than its second operand; otherwise it evaluates to `false`
 
 Greater than `>`
