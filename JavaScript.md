@@ -61,11 +61,13 @@ evaluates to `true` if its first operand is less than or equal to its second ope
 evaluates to `true` if its first operand is greater than or equal to its second operand; otherwise it evaluates to `false`
 
 #### Strict equality `===`
+checks whether its operands are "identical" using a strict definition of sameness that does not include any type conversion of the operands. If the operands have different types, they are not equal. If both operands are primitive types **(Boolean type, Null type, Undefined type, Number Type, String type, Symbol type)** and their values are equal, they are equal. If both operands refer to the same object object, array or function, they are equal....TBC
 
 #### Strict inequality `!==`
+it returns `false` if two values are strictly equal to each other
 
 #### Loose equality `==`
-If the values of the two operands are not the same data type, it will attempt some type conversions and tries the comparison again. for example `1 == "1"`
+If the values of the two operands are not the same data type, it will attempt some type conversions and tries the comparison again. for example `1 == "1"` evaluates to `true`
 
 
 ## Type conversion / coercion
