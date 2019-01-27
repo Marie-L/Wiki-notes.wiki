@@ -4,4 +4,4 @@ American Standard Code for Information Interchange or ASCII is a "character enco
 
 > Both ISO-8859-1 (default in HTML 4.01) and UTF-8 (default in HTML5), are built on ASCII.
 
-[https://www.w3schools.com/charsets/ref_html_ascii.asp](ASCII ref)
+[ASCII ref](https://www.w3schools.com/charsets/ref_html_ascii.asp)
