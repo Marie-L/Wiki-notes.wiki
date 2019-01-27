@@ -94,7 +94,7 @@ will also display as a string
 
 ## The Typeof Operator
 
-a unary operator that is placed before its single operand, which can be of any type. Its value is a string that specifies the exact type of the operand. So for example👇
+a unary (consisting a single component) operator that is placed before its single operand, which can be of any type. Its value is a string that specifies the exact type of the operand. So for example👇
 
     var ageJohn = 28, ageMark = 33;
     var johnOlder = ageJohn < ageMark;
