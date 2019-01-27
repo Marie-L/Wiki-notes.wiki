@@ -110,6 +110,19 @@ the result for `typeof ageJohn` is `Number`
 
 the result for `typeof johnOlder` is `Boolean`
 
+## operator precedence
+ - which means, which operator is executed first
+
+    var now = 2018;
+    var yearJohn = 1989;
+    var fullAge = 18;
+
+#### Multiple operators
+
+ in this line the - gets executed first, then `>=` and then `=` is last.
+
+    var isFullAge = now - yearJohn >= fullAge; //true
+
 
 [Package.JSON](https://github.com/Marie-L/Intro/wiki/Package.json)
 
