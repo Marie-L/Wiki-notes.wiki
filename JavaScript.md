@@ -28,14 +28,16 @@ arithmetic operators
 ## Relational Operators
 
 #### Less than `<`
+evaluates to `true` if its first operand is less than its second operand; otherwise it evaluates to `false`
 
+#### Greater than `>`
 evaluates to `true` if its first operand is greater than its second operand; otherwise it evaluates to `false`
 
-Greater than `>`
+#### Less than or equal `<=`
+evaluates to `true` if its first operand is less than or equal to its second operand; otherwise it evaluates to `false`
 
-Less than or equal `<=`
-
-Greater than or equal `>=`
+#### Greater than or equal `>=`
+evaluates to `true` if its first operand is greater than or equal to its second operand; otherwise it evaluates to `false`
 
 ## Type conversion / coercion
 
