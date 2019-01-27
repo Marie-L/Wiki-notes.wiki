@@ -15,7 +15,7 @@ Javascript will convert the data type as it is needed so for example:
     var firstName = 'John'; //string literal
     var age = 28; //number
 
-console.log(firstName + ' ' + age);
+    console.log(firstName + ' ' + age);
 
 In the console, the `var age` is converted and the both will display as strings.
 
