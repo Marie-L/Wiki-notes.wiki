@@ -104,8 +104,10 @@ a unary operator that is placed before its single operand, which can be of any t
     console.log(typeof 'Mark is older than John');
     
 
-the result for `typeof 'Mark is older than John` is ``string`
-the result for `typeof ageJohn` is `Number`
+the result for `typeof 'Mark is older than John'` is `string`
+
+the result for `typeof ageJohn` is `Number` 
+
 the result for `typeof johnOlder` is `Boolean`
 
 
