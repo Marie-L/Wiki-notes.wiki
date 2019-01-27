@@ -123,6 +123,14 @@ the result for `typeof johnOlder` is `Boolean`
 
     var isFullAge = now - yearJohn >= fullAge; //true
 
+## Conditionals
+
+They are control statements which will execute or skip statements depending on the value of a specified expression. These statements are the decision points of your code.
+
+`if` acts as the fundamental control statement which allows JavaScript to execute statements conditionally. There are two forms:
+
+    if (expression)
+    statement 
 
 [Package.JSON](https://github.com/Marie-L/Intro/wiki/Package.json)
 
