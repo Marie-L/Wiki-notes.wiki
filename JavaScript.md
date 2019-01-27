@@ -8,9 +8,9 @@ It was developed in 10 days by Brendan Eich for netscape navigator, one of the f
 
 > JavaScript is a multi-paradigm, dynamic language with types and operators, standard built-in objects, and methods. Its syntax is based on the Java and C languages — many structures from those languages apply to JavaScript as well. JavaScript supports object-oriented programming with object prototypes, instead of classes. JavaScript also supports functional programming — functions are objects, giving functions the capacity to hold executable code and be passed around like any other object.
 
-## Basic operators
+## Variable Declaration
 
- you can declare all of the variables at the top and then don't have to reuse the var keyword
+ you can declare multiple variables at the top with same the `var` keyword
 `var year`, `yearJohn`, `yearMark;`
 
 each variable needs to have a value assigned to it
@@ -59,6 +59,14 @@ evaluates to `true` if its first operand is less than or equal to its second ope
 
 #### Greater than or equal `>=`
 evaluates to `true` if its first operand is greater than or equal to its second operand; otherwise it evaluates to `false`
+
+#### Strict equality `===`
+
+#### Strict inequality `!==`
+
+#### Loose equality `==`
+If the values of the two operands are not the same data type, it will attempt some type conversions and tries the comparison again. for example `1 == "1"`
+
 
 ## Type conversion / coercion
 
