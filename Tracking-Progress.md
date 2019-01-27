@@ -14,7 +14,7 @@ Here I'll be documenting my progress on the Software Development Apprenticeship 
 
 [Next.js](https://github.com/Marie-L/Intro/wiki/Next.js)
 
-Three.js
+[Three.js](https://github.com/Marie-L/Intro/wiki/Three.js)
 
 ## Version Control
 
