@@ -25,6 +25,16 @@ arithmetic operators
     console.log(now * 2);
     console.log(now / 10);
 
+## Arithmetic Operators
+
+`*` **Multiplication**
+`/` **Division**
+`%` **Modulo** - It returns the remainder after whole number division of the first operand by the second operand
+`+` **Addition** - can also concatenate string operands
+`-` **Subtraction**
+`++` **Increment** - adds 1 to..
+`--` **Decrement** - subtracts 1 to..
+
 ## Relational Operators
 
 Relational operators test for a relationship between two values then will return `true` or `false` depending on whether that relationship exists. They always evaluate to a **boolean value**.
