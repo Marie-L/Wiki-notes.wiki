@@ -19,13 +19,13 @@
 suggested 3rd line
 `import { nodeSelector, addClass, removeClass } from '../../utils/utils.js'`
 
-`const responsivePagination = () => {
-  console.log($('.pager').children().length > 7);
-  console.log(nodeSelector('.pager'))
-  if (window.innerWidth < (Settings.gridBreakpoint.xs + 50) && $('.pager').children().length > 7) {
-    $('.item-list').addClass('responsive-pagination');
-  } else {
-    $('.item-list').removeClass('responsive-pagination');
-  }
-};
-export default responsivePagination;`
+    const responsivePagination = () => {
+      console.log($('.pager').children().length > 7);
+      console.log(nodeSelector('.pager'))
+      if (window.innerWidth < (Settings.gridBreakpoint.xs + 50) && $('.pager').children().length > 7) {
+        $('.item-list').addClass('responsive-pagination');
+      } else {
+        $('.item-list').removeClass('responsive-pagination');
+      }
+    };
+    export default responsivePagination;
