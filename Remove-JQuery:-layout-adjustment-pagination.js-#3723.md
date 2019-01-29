@@ -12,3 +12,6 @@
 // must finish javascript
 // must import utils which is a node selector helper function - look into array es6 functions must rsearch
 // re write it in vanilla js and not in jquery - focus on add and removing the classes
+
+
+`import { nodeSelector, addClass, removeClass } from '../../utils/utils.js'`
