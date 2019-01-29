@@ -7,6 +7,19 @@
 * check _include-pager.scss, find out if we can do it without javascript - theres a rule
 * maybe can check if it can be done in the drupal template
 
+This worked in the linting testing
+
+`function responsivePagination (settings, item){
+
+
+  if (window.innerWidth < settings.gridBreakpont.xs + 50 && '.pager'.children.length > 7)
+  { item.classList.add('.item-list');
+  } else {
+    item.classList.remove('.item-list');
+  }
+}
+responsivePagination();
+`
 
 
 * must re write in vanilla javascript
