@@ -1,12 +1,15 @@
-//task - work out how it works and then work out removing or reducing it
-// look into media queries css, check with jason and work out if its necessary
-//possibly the pager is necessary - could add 60 pixels
-//check _include-pager.scss, find out if we can do it without javascript - theres a rule
-//maybe can check if it can be done in the drupal template
+**problem based learning**
+
+## task 
+* work out how it works and then work out removing or reducing it
+* look into media queries css, check with jason and work out if its necessary
+* possibly the pager is necessary - could add 60 pixels
+* check _include-pager.scss, find out if we can do it without javascript - theres a rule
+* maybe can check if it can be done in the drupal template
 
 
 
-//must re write in vanilla javascript
+* must re write in vanilla javascript
 
 // template.php - you can you see how the function
 // must finish javascript
