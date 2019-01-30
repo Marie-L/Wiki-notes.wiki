@@ -9,3 +9,18 @@ to stop the virtual machine, run
 to run Drush commands
 
     $ vagrant ssh
+
+to run clear JavaScript & CSS cache
+
+    $ drush cc css-js
+
+to run clear the full cache
+
+    $ drush cc all
+
+
+
+to exit
+
+    $ exit
+
