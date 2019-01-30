@@ -20,7 +20,6 @@ continued from css tricks article ....
 ## TL;DR graphic
 
 ![diagram2](https://css-tricks.com/wp-content/uploads/2016/03/headless.svg)
-![diagram3](https://css-tricks.com/wp-content/uploads/2016/03/headless.svg)
 
 [headless CMS - CSS Tricks](https://css-tricks.com/what-is-a-headless-cms/)
 
