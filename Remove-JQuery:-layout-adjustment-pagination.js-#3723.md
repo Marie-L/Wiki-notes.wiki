@@ -123,6 +123,8 @@ the console returned this
 so it worked! Now I must write a for each loop
 
 
+
+for it else, check that the truthy statement produces what i want, console log it - keep to triangle
   
  
  
