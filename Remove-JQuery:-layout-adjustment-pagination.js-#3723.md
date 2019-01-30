@@ -42,3 +42,27 @@ suggested 3rd line
       }
     };
     export default responsivePagination;
+
+## Refactoring Jquery to Vanilla JS 
+
+below is my first attempt:
+
+    function responsivePagination (w,settings, pager, item){
+
+       var w = window.innerWidth ;
+      var settings = { gridBreakpont: { xs:500, s: 768, m:               
+       1024, ml: 1200, l: 1280, xl: 1440 },
+         }
+        var pager = document.getElementById('.pager');
+       var item = document.getElementById('.item-list');
+
+         if (w < settings.gridBreakpont.xs + 50 && 
+         pager.children.length > 7){ 
+        item.classList.add;
+       } else {	  
+	    item.classList.remove;
+	  }
+       	}
+         export default responsivePagination;	
+
+ 
