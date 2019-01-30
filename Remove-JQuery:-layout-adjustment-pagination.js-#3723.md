@@ -73,6 +73,8 @@ I used `getElementById` but specified a class. so after converting this in ES6 s
 
     const pager = document.getElementsByClassName('pager');
 
+so I didn't need to add the `.` before `pager` .
+
 Instead of declaring this:
 
     var settings = { gridBreakpont: { xs:500, s: 768, m: 1024, 
@@ -84,4 +86,43 @@ I should instead import the js module :
 
 and capitalise `settings.gridB...` to `Settings.gridB...` to prevent one error
 
+Then I had to edit the function into ES6 which started off looking like this : 
+
+    function responsivePagination () {
+
+to this
+
+    const  responsivePagination = () => {
+
+then rest
+
+      const w = window.innerWidth ;
+
+      const pager = document.getElementsByClassName('pager');
+      const item = document.getElementsByClassName('item- 
+      list');
+
+I had to console log the name of the function `pager` with the class `pager`, which returned:
+
+    pager HTMLCollection [ul.pager]
+
+ this means that the elements have been retrieved and are returned in a **HTML collection** which is an 'array-like' object.
+
+It's necessary to convert them into actual arrays and so I must use a helper function called **nodeList ** to perform this task. so create a new `const` variable assign `nodeList` as the value and then pass `pager` as an argument. 
+
+    const pagerArray = nodeList (pager);
+
+To check it I ,`console.log('array1', pagerArray)`:
+
+the console returned this
+
+    array1 [ul.pager]
+    0: ul.pagerlength: 
+    1__proto__: Array(0)
+
+so it worked! Now I must write a for each loop
+
+
+  
+ 
  
