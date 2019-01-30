@@ -1,0 +1,1 @@
+![diagram](https://www.cyon.ch/blog/wp-content/uploads/2016/06/headless-vs-traditional-cms.webp)
