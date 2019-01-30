@@ -63,6 +63,25 @@ below is my first attempt:
 	    item.classList.remove;
 	  }
        	}
-         export default responsivePagination;	
+         export default responsivePagination;
+
+first school girl error
+
+    var pager = document.getElementById('.pager');	
+
+I used `getElementById` but specified a class. so after converting this in ES6 syntax, this should look like:
+
+    const pager = document.getElementsByClassName('pager');
+
+Instead of declaring this:
+
+    var settings = { gridBreakpont: { xs:500, s: 768, m: 1024, 
+    ml: 1200, l: 1280, xl: 1440 },
+
+I should instead import the js module : 
+
+     import Settings from './../../settings';
+
+and capitalise `settings.gridB...` to `Settings.gridB...` to prevent one error
 
  
