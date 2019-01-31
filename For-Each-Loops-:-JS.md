@@ -9,5 +9,5 @@ Contains three expressions separated by `;` inside the parentheses `(``)`:
 1. an **iteration statement** is used to update the iterator variable on each loop.
 
     for (let counter = 0; counter < 4; counter++) {
-      console.log(counter);
-    }
+    console.log(counter);
+      }
