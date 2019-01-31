@@ -39,10 +39,11 @@ const vacationSpots = ['Bali', 'Paris', 'Tulum'];
       console.log('I would love to visit ' + vacationSpots[i]);
     }
 
+## Nested loops
+
     let bobsFollowers = ['Joe', 'Marta', 'Sam', 'Erin'];
     let tinasFollowers = ['Sam', 'Marta', 'Elle'];
     let mutualFollowers = [];
-
 
     for (let i = 0; i < bobsFollowers.length; i++) {
       for (let j = 0; j < tinasFollowers.length; j++) {
