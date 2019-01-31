@@ -5,5 +5,5 @@ Welcome to the portfolio wiki!
 ![sea of code](https://media.giphy.com/media/zXmbOaTpbY6mA/giphy.gif)
 ![](https://i.gifer.com/NvL.gif)
 ![](https://i.gifer.com/a4U.gif)
-![](https://media.giphy.com/media/26n6XJdl64LQBlOCs/giphy.gif)
+![](https://i.giphy.com/media/26n6XJdl64LQBlOCs/giphy.webp)
 ![](https://giant.gfycat.com/BoilingUnhappyAfricanpiedkingfisher.webm)
