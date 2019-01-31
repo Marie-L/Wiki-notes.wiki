@@ -41,6 +41,8 @@ const vacationSpots = ['Bali', 'Paris', 'Tulum'];
 
 ## Nested loops
 
+if `bobFollowers equals` `tinasFollowers`, then push `bobFollowers` to the empty array `mutualFollowers`
+
     let bobsFollowers = ['Joe', 'Marta', 'Sam', 'Erin'];
     let tinasFollowers = ['Sam', 'Marta', 'Elle'];
     let mutualFollowers = [];
