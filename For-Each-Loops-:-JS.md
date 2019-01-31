@@ -1,3 +1,5 @@
+**For loops are great for iterating over data structures.**
+
 ## Structure
 
 Contains three expressions separated by `;` inside the parentheses `(``)`:
@@ -8,17 +10,24 @@ Contains three expressions separated by `;` inside the parentheses `(``)`:
 
 1. an **iteration statement** is used to update the iterator variable on each loop.
 
-    for (let counter = 0; counter < 4; counter++) {
-    console.log(counter);
-      }
+     for (let counter = 0; counter < 4; counter++) {
+     console.log(counter);
+       }
 
-    for (let counter = 5; counter < 11; counter++) {
-       console.log(counter);
-     } 
+     for (let counter = 5; counter < 11; counter++) {
+        console.log(counter);
+      } 
 
 
  The loop below loops from 0 to 3. Edit it to loop backwards from 3 to 0
 
     for (let counter = 3; counter >= 0; counter--){
       console.log(counter);
+    }
+
+how to iterate through arrays
+
+    const animals = ['Grizzly Bear', 'Sloth', 'Sea Lion'];
+    for (let i = 0; i < animals.length; i++){
+      console.log(animals[i]);
     }
