@@ -4,3 +4,4 @@ Welcome to the portfolio wiki!
 
 ![sea of code](https://media.giphy.com/media/zXmbOaTpbY6mA/giphy.gif)
 ![](https://i.gifer.com/NvL.gif)
+![](https://i.gifer.com/a4U.gif)
