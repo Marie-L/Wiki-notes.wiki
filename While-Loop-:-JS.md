@@ -6,7 +6,7 @@ while loop with a condition that checks if the currentCard does not have that va
 
 
 
-Math.floor(Math.random() * 4) will give us a random number from 0 to 3. We'll use this number to index the cards array, and assign the value of currentCard to a random element from that array.
+`Math.floor(Math.random() * 4)` will give us a random number from `0` to `3`. We'll use this number to index the cards array, and assign the value of currentCard to a random element from that array.
 
     const cards = ['diamond', 'spade', 'heart', 'club'];
 
