@@ -20,3 +20,13 @@ while loop with a condition that checks if the currentCard does not have that va
 ## Do...While
 
 A do...while statement says to do a task once and then keep doing it until a specified condition is no longer met. The syntax for a do...while statement looks like this:
+
+    const cupsOfSugarNeeded = 1;
+    const cupsAdded = 0;
+
+    do { cupsAdded++
+    } while (cupsAdded < cupsOfSugarNeeded);
+
+this example -  increments cupsAdded by one while cupsAdded is less than cupsOfSugarNeeded.
+
+
