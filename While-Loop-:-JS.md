@@ -29,4 +29,4 @@ A do...while statement says to do a task once and then keep doing it until a spe
 
 this example -  increments cupsAdded by one while cupsAdded is less than cupsOfSugarNeeded.
 
-The break keyword allows programs to “break” out of the `loop` from within the loop's block
+The `break` keyword allows programs to `break` out of the `loop` from within the loop's block
