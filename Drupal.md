@@ -47,3 +47,16 @@ http://default/user/reset/1/1542213062/V9RBeawoSy9wbQY62Rd1pLco3JmhkAxc959CfUYGa
 1. and see it's been **overidden** then select this
 1. go to **view** 
 1. and then click **revert changes**
+
+## Updating the database
+
+First request a copy of the db from a backend dev on the team.
+copy the db into the directory for your local site in the mariadb-init folder
+then enter the directory for the vagrant
+and then `vagrant up`
+then `vagrant ssh`
+then `drush sql-cli < /mariadb-init/dump-file.sql`
+
+and it should take a few minutes but will work 😃
+
+(this was executed on weds 6th feb, for tkt #3724)
