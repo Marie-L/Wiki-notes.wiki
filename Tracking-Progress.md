@@ -10,10 +10,11 @@
 
 [PHP](https://github.com/Marie-L/Intro/wiki/PHP)
 
+JSX
 
 ## Libraries 
 
-[Next.js](https://github.com/Marie-L/Intro/wiki/Next.js)
+[React](https://github.com/Marie-L/Intro/wiki/React)
 
 [Three.js](https://github.com/Marie-L/Intro/wiki/Three.js)
 
@@ -29,9 +30,7 @@
 
 [Drupal](https://github.com/Marie-L/portfolio/wiki/Drupal)
 
-[React](https://github.com/Marie-L/Intro/wiki/React)
-
-
+[Next.js](https://github.com/Marie-L/Intro/wiki/Next.js)
 
 ## Shell Scripting
 
