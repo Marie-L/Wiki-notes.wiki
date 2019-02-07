@@ -151,3 +151,5 @@ They are control statements which will execute or skip statements depending on t
 the definition of a function is a block of code which consists of a group of sequence of statements that perform a specific task.
 
 ![](https://s3.amazonaws.com/codecademy-content/courses/learn-javascript-functions/functions_2.gif)
+
+![](https://s3.amazonaws.com/codecademy-content/courses/learn-javascript-iterators/iterator+anatomy.svg)
