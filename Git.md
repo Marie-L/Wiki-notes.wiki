@@ -116,3 +116,27 @@ Remove file from staging
 ## Other 
 
 [Setting up Drupal environment in AWS](https://github.com/Marie-L/Intro/wiki/Setting-up-drupal-environment-in-AWS)
+
+## GitHub
+
+creating a new remote repository
+
+create a new repo in the git UI, don't click add `readme.md`
+
+In the terminal type `mkdir` `<name>` in the Sites directory ....
+
+find `…or push an existing repository from the command line`  in _**gitHub**_ and paste the whole line into your directory
+
+the run `git push -u origin master`
+
+## Fatal: remote origin already exists
+
+run
+
+`git remote rm origin`
+
+the run
+
+`git remote add myorigin git@github.com:myname/oldrep.git`  (find this on gitHub under `…or create a new repository on the command line`)
+
+
