@@ -65,4 +65,3 @@ JSX
 [Navigating the code base](https://github.com/Marie-L/Intro/wiki/Navigating-the-code-base)
 
 
-![gaming coder](https://media.giphy.com/media/r6d8xkfkZo6HK/giphy.gif)
