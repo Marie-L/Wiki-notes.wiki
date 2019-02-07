@@ -145,3 +145,7 @@ They are control statements which will execute or skip statements depending on t
 [Data Types](https://github.com/Marie-L/Intro/wiki/Data-types)
 
 [Three.js](https://github.com/Marie-L/Intro/wiki/Three.js)
+
+## Functions
+
+the definition of a function is a block of code which consists of a group of sequence of statements that perform a specific task.
