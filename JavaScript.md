@@ -155,3 +155,7 @@ the definition of a function is a block of code which consists of a group of seq
 ![](https://s3.amazonaws.com/codecademy-content/courses/learn-javascript-functions/Diagram/declaration.svg)
 
 ![](https://s3.amazonaws.com/codecademy-content/courses/learn-javascript-iterators/iterator+anatomy.svg)
+
+### Hoisting
+
+allows functions to be called before they are defined
