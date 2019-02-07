@@ -156,6 +156,38 @@ the definition of a function is a block of code which consists of a group of seq
 
 ![](https://s3.amazonaws.com/codecademy-content/courses/learn-javascript-iterators/iterator+anatomy.svg)
 
+    function sayThanks(){
+      for ( var i= 0; i<3; i++){console.log('Thank you for your purchase! We appreciate your business.')}
+    };
+
+sayThanks();
+
+![](https://s3.amazonaws.com/codecademy-content/courses/learn-javascript-functions/Diagram/function+parameters.svg)
+
+### Parameters and arguments
+
+params allow functions to take input(s) and to perform tasks using them. They are placeholders for the information which will be passed in.
+
+params that are used when the function is called are called _**Arguments**_. This value of an argument can be in numerical values or variables.
+
+
+    var name = 'clare';
+
+    function sayThanks(name) {
+  
+    console.log('Thank you' + name + 'for your purchase! We appreciate your business.');
+
+
+or 
+
+    function sayThanks(name) {
+    console.log('Thank you for your purchase ' + name + '! We appreciate your business.');
+    }
+
+    sayThanks('claire');
+    }
+
+
 ### Hoisting
 
 allows functions to be called before they are defined
