@@ -9,7 +9,9 @@ it was necessary to check if the variable is defined before the code block can b
     if (window.innerWidth < (Settings.gridBreakpoint.xs + 50) && pager.children.length > 7) 
         { item.classList.add('responsive-pagination');	    
              }
+
 **after**
+
              if (pager && typeof item !== 'undefined') {
                if (window.innerWidth < (Settings.gridBreakpoint.xs + 50) && pager.children.length > 7) {
                 } item.classList.add('responsive-pagination');	    
