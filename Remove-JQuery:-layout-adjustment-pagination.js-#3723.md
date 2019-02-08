@@ -1,5 +1,7 @@
 **problem based learning**
 
+[bug fix](https://github.com/Marie-L/Intro/wiki/Problem-based-learning:-check-if-variables-are-defined-%233723)
+
 ## task 
 * work out how it works and then work out removing or reducing it
 * look into media queries css, check with jason and work out if its necessary
