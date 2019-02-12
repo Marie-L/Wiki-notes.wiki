@@ -6,3 +6,5 @@
 1. Add the date. By default it will give me UNIX time stamp so I must change this (add new field - date)
 1. use a plugin to transform the date
 1. use a Drupal template to add markup
+
+this is using the panels module - which can be done within the user interface.
