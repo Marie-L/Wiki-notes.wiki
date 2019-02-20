@@ -45,3 +45,19 @@ it's not loosely typed unlike javascript
 you query or modify/mutate the data
 
 we're using a Prisma server
+
+WHAT ARE????
+
+
+JWT COOKIES
+
+how do tokens get set in the cookie?
+
+current user query? - this can be imported
+refetch queries?
+ what is ctx ??? ()ctx.response.clearcookie context?
+mutations in the db???
+what are tokens in this context ?? token expiry?? somehow linked to resetting password
+
+what is randombytes???
+THE SIGN UP IS DONE USING GQL
