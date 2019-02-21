@@ -58,6 +58,9 @@ refetch queries?
  what is ctx ??? ()ctx.response.clearcookie context?
 mutations in the db???
 what are tokens in this context ?? token expiry?? somehow linked to resetting password
+reset token as well as token expiry
 
 what is randombytes???
+what is promise -ify???
+
 THE SIGN UP IS DONE USING GQL
