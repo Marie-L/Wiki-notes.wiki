@@ -61,3 +61,7 @@ http://default/user/reset/1/1542213062/V9RBeawoSy9wbQY62Rd1pLco3JmhkAxc959CfUYGa
 1. go to **view** 
 1. and then click **revert changes**
 
+
+## Drupal dashboard
+
+[d7 dashboard](http://dashboard.corporate.drupalvm/)
