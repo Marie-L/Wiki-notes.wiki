@@ -67,3 +67,13 @@ http://default/user/reset/1/1542213062/V9RBeawoSy9wbQY62Rd1pLco3JmhkAxc959CfUYGa
 [d7 dashboard](http://dashboard.corporate.drupalvm/)
 
 to check details for solr etc this is the place to go, click solr, open
+
+to update solr, go to the drupal UI > configuration > search and meta data > Search API > Corporate prod (0verridden)
+
+solr host: local host
+
+path : 8983
+
+solr path: /solr/d7
+
+save settings 
