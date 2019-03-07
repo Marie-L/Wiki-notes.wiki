@@ -65,3 +65,5 @@ http://default/user/reset/1/1542213062/V9RBeawoSy9wbQY62Rd1pLco3JmhkAxc959CfUYGa
 ## Drupal dashboard
 
 [d7 dashboard](http://dashboard.corporate.drupalvm/)
+
+to check details for solr etc this is the place to go, click solr, open
