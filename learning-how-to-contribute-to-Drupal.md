@@ -47,3 +47,5 @@ there are many different ways to contrib
 
 so for example reporting bugs and opening issues and also write tests too, so you must write down clearly the steps to reproduce the problem, then the next level is to write tests and its a good indicator for example if you write a test that fails. fix it itself
 
+
+install Drupal extension - dreditor !!
