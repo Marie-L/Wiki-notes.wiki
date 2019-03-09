@@ -5,6 +5,7 @@
 > Other distributions: quick-start tools, starting points for developers and site builders.
 > the purpose of drupal 8 distributions
 
+[drupal distribution](https://www.vardot.com/en/blog/what-drupal-distribution-and-why-do-you-need-it)
 
 contribution
 
