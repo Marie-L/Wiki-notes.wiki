@@ -7,6 +7,8 @@
 
 [drupal distribution](https://www.vardot.com/en/blog/what-drupal-distribution-and-why-do-you-need-it)
 
+"A Drupal distribution is collection of Drupal and other software components built, assembled and configured so that it can be used essentially "as is" for its intended purpose."
+
 contribution
 
 
