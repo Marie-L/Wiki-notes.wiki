@@ -1,5 +1,15 @@
 story first drupal is a term that he coined
 
+his company MD systems developed primer
+
+built around the paragraphs module
+
+[Primer by MD Systems](https://www.md-systems.ch/en/blog/md-systems/2017/08/08/meet-primer-our-drupal-8-solution-for-all-kinds-of-organizations)
+
+they sell primer based sites
+
+MD systems are maintainers of the paragraphs
+
 a discovery trail (develop a mindset)
 
 summary of 2 years journey of paragraphs development
@@ -7,6 +17,8 @@ summary of 2 years journey of paragraphs development
 obsolete drupalisms...
 
 gutenberg - is the new wordpress editing UI
+
+[word press new editor](https://wordpress.org/gutenberg/)
 
 we need to iterate
 -with real content, real workflows, real people
