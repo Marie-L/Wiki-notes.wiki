@@ -71,6 +71,8 @@ Beginning
 
 **TO GET A DISTINCTION YOU MUST TIE YOUR EVIDENCE TO THE SOFTWARE LIFE CYCLE**
 
+usability testing is a type of functional testing
+
 
 
 
