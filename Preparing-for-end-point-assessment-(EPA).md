@@ -69,6 +69,8 @@ Beginning
 
 **WRITE BUILD PLANS - show that you're going above and beyond**
 
+**TO GET A DISTINCTION YOU MUST TIE YOUR EVIDENCE TO THE SOFTWARE LIFE CYCLE**
+
 
 
 
