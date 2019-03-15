@@ -73,6 +73,18 @@ Beginning
 
 usability testing is a type of functional testing
 
+load testing, stress testing !!! ask Emmanuela about this
 
+SECURITY TESTING !!!
+
+include work on accessibility and include the fact that I'm testing the fix and this also link this to MAINTENANCE part of the SDLC plan 
+
+how i go about fixing
+
+* PLAN 
+* ACTION 
+* RESULTS
+
+ must add a testing plan with budget etc
 
 
