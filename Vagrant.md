@@ -24,3 +24,9 @@ to exit
 
     $ exit
 
+to revert features 
+
+    $ drush fr-all or 
+
+    $ drush fra
+
