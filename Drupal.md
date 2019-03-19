@@ -40,6 +40,16 @@ and it should take a few minutes but will work 😃
 
 (this was executed on weds 6th feb, for tkt #3724)
 
+## after updating changes in master (that needed to be reset etc)
+
+run...
+
+    $ drush updatedb
+
+    $ drush fra -y (this is a feature revert)
+
+    $ drush cc all 
+
 ## Creating a new admin account using one time log in
 
 run this command inside the drupal vm :
