@@ -139,4 +139,7 @@ the run
 
 `git remote add myorigin git@github.com:myname/oldrep.git`  (find this on gitHub under `…or create a new repository on the command line`)
 
+ This command - I must read up on more !!
+chmod 777 - this helped to resolve an error i had with not being able to pull file to master (i was 113 commits behind) this is the error msg `error: Your local changes to the following files would be overwritten by merge:
+``Please move or remove them before you merge`
 
