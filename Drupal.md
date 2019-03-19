@@ -44,7 +44,7 @@ and it should take a few minutes but will work 😃
 
 run...
 
-    $ drush updatedb
+    $ drush updatedb , or drush updb
 
     $ drush fra -y (this is a feature revert)
 
