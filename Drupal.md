@@ -87,3 +87,34 @@ path : 8983
 solr path: /solr/d7
 
 save settings 
+
+Drupal Theming 
+
+- overview of template.php
+
+three steps to theming
+
+- template files (.tpl.php)
+-replacing tpl.php.varaible
+- theme functions overriding
+
+inside the developers theme directory
+
+MyTheme dir/ folder
+
+- myTheme.info
+- page.tpl.php
+- template.php
+
+template.php
+
+contains pure php a place for extensive logic or sql queries
+
+to provide a new variable in the file, you must create a new function and then prefix the name of the theme at the start. also need to add underscore so for example.
+
+`myTheme_preprocess(&$vars, $hooks)` the name of the hook should be the same name as the tpl.php file which is...
+
+theme functions are never called directly. So for example it is written as follows:
+-theme('username', $object)
+
+
