@@ -42,7 +42,7 @@ to see the last 10 commands
 
     $ history 10
 
-Update master branch
+Update master branch (NOTE: git pull will add changes from other workspaces to yours, fetch will only see the changes but not apply)
 
     $ git checkout master
 
