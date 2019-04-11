@@ -143,3 +143,17 @@ the run
 chmod 777 - this helped to resolve an error i had with not being able to pull file to master (i was 113 commits behind) this is the error msg `error: Your local changes to the following files would be overwritten by merge:
 ``Please move or remove them before you merge`
 
+### config file in git
+
+includes, remote origin, git url
+
+### git flow
+
+environments / branches
+
+- master
+- release
+- develop
+- hot fix (the only time you can push directly to master)
+-feature
+
