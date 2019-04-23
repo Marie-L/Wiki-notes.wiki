@@ -2,7 +2,7 @@ to check details for solr etc this is the place to go, click solr, open
 
 to update solr, go to the drupal UI > configuration > search and meta data > Search API > Corporate prod (0verridden)
 
-solr host: local host
+solr host: localhost
 
 path : 8983
 
