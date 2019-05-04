@@ -2,7 +2,7 @@ The quickest way to open the file an edit it type:
 
 `nano ~/.bashrc`
 
-**UPDATE:** my  `~/.bashrc` currently has this `alias ls='ls -C'` after I removed an Atom.app shortcut. 
+**UPDATE:** my  `~/.bashrc` currently has this `alias ls='ls -C'` after I removed an Atom.app shortcut. I ended up removing everything and the behavior didn't change. `ls` works but it lists everything and not just directories
 
 I posted this problem
 
