@@ -2,6 +2,8 @@ The quickest way to open the file an edit it type:
 
 `nano ~/.bashrc`
 
+**UPDATE:** my  `~/.bashrc` currently has this `alias ls='ls -C'` after I removed an Atom.app shortcut. 
+
 I posted this problem
 
 "Hello, I'm new to this slack group and I have a question about the mac terminal, in particular how to remove access control list 'trailing'
