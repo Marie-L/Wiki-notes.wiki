@@ -1,3 +1,6 @@
+The quickest way to open the file an edit it type:
+
+`nano ~/.bashrc`
 
 I posted this problem
 
