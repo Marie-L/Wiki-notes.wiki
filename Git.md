@@ -157,3 +157,24 @@ environments / branches
 - hot fix (the only time you can push directly to master)
 -feature
 
+# ERROR: git@github.com: Permission denied (publickey).
+
+after running `git push -u origin master` I got this error :
+
+    git@github.com: Permission denied (publickey).
+    fatal: Could not read from remote repository.
+
+    Please make sure you have the correct access rights
+    and the repository exists.
+
+the problem was that the SSH key on my personal wasn't added to my gitHub account.
+
+so I needed to open a shell in the terminal, run `cat ~/.ssh/id_rsa.pub` or `cat ~/.ssh/id_dsa.pub` to access the SSH key
+
+then copy the key `ssh xvghsjchdkcdkchkc`
+
+open gitHub, go to `settings` and select `SSH and GPG Keys`, then select `New SSH Key`
+
+
+
+
