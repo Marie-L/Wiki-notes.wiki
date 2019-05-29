@@ -1,0 +1,1 @@
+[Understanding entities & data structures in drupal](https://www.slideshare.net/AcquiaInc/entities-101-understanding-data-structures-in-drupal)
