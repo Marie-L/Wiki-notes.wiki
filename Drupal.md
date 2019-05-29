@@ -10,6 +10,8 @@ Everything Drupal!!
 
 [drupal hooks](https://github.com/Marie-L/Intro/wiki/Drupal-hooks/_edit)
 
+[Drupal data structures](https://github.com/Marie-L/Wiki-notes/wiki/Drupal-Data-Structures)
+
 ## Importing or updating database
 
 Request a copy of the database
