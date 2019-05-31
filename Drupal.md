@@ -29,6 +29,8 @@ so in the case of 14th nov:
 
     $ mysql -uroot -proot drupal < var/www/corporate/www/mariadb-init/corpdb081118.sql
 
+
+
 ## Updating the database
 
 First request a copy of the db from a backend dev on the team.
@@ -37,6 +39,10 @@ then enter the directory for the vagrant
 and then `vagrant up`
 then `vagrant ssh`
 then `drush sql-cli < /mariadb-init/dump-file.sql`
+
+**MUST USE THIS COMMAND** 
+
+but if I'm inside `mariab-init` then run `drush sql-cli < dump-file.sql`
 
 and it should take a few minutes but will work 😃
 
