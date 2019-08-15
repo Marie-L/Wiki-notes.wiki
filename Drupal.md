@@ -1,5 +1,12 @@
 Everything Drupal!!
 
+# getting images to appear in local env 
+
+run `drush drush en stage_file_proxy
+`
+
+
+
 [Vagrant](https://github.com/Marie-L/Intro/wiki/Vagrant)
 
 [Twig](https://github.com/Marie-L/Intro/wiki/Twig)
