@@ -7,7 +7,8 @@ run `drush en stage_file_proxy`
 if there's an error, find `settings.php`
 
 add
-```$conf['stage_file_proxy_origin'] = 'https://WellcomeWeb:2!5Eust0nRd@wt-corporate-master.codeenigma.net';
+```
+$conf['stage_file_proxy_origin'] = 'https://WellcomeWeb:2!5Eust0nRd@wt-corporate-master.codeenigma.net';
 $conf['stage_file_proxy_use_imagecache_root'] = TRUE;
 ```
 
