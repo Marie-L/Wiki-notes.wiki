@@ -10,6 +10,7 @@ add
 ```
 $conf['stage_file_proxy_origin'] = 'https://WellcomeWeb:2!5Eust0nRd@wt-corporate-master.codeenigma.net';
 $conf['stage_file_proxy_use_imagecache_root'] = TRUE;
+
 ```
 
 if you can edit and need to change permissions, the cd in the right dir and run `git config core.fileMode false`, `sudo chmod 777 settings.php`
