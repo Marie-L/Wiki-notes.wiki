@@ -2,8 +2,16 @@ Everything Drupal!!
 
 # getting images to appear in local env 
 
-run `drush drush en stage_file_proxy
-`
+run `drush en stage_file_proxy`
+
+if there's an error, find `settings.php`
+
+add
+```$conf['stage_file_proxy_origin'] = 'https://WellcomeWeb:2!5Eust0nRd@wt-corporate-master.codeenigma.net';
+$conf['stage_file_proxy_use_imagecache_root'] = TRUE;
+```
+
+if you can edit and need to change permissions, the cd in the right dir and run `git config core.fileMode false`, `sudo chmod 777 settings.php`
 
 
 
