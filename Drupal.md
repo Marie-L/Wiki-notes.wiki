@@ -5,8 +5,10 @@ Everything Drupal!!
 
 discovery : how are the fields indexed ?
 
-using a call back function
+using a call back function to 'extend' the search API (Search API Solr)
 
+within i is a function called `alterItems`
+ and here is where the paragraph fields in an array.
 ```
 class CorpSearchParagraphAdd extends SearchApiAbstractAlterCallback {
 
