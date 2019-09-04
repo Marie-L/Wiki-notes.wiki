@@ -1,5 +1,11 @@
 Everything Drupal!!
 
+
+# debugging indexing using solar
+
+discovery : how are the fields indexed ?
+
+
 # installing module in command line drupal 7
 
 download zip file from contrib module site, copy the folder to `sites/all/modules/contrib` the run `drush en <module_name>` to enable
