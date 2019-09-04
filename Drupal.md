@@ -5,6 +5,47 @@ Everything Drupal!!
 
 discovery : how are the fields indexed ?
 
+using a call back function
+
+```
+class CorpSearchParagraphAdd extends SearchApiAbstractAlterCallback {
+
+  public function alterItems(array &$items) {
+    $paragraphs_fields = array('field_paragraphs_content', 'field_sections', 'field_grantholder_institution');
+
+//    // Prevent session information from being saved while indexing.
+//    drupal_save_session(FALSE);
+
+    // Force the current user to anonymous to prevent access bypass in search
+    // indexes.
+//    $original_user = $GLOBALS['user'];
+//    $GLOBALS['user'] = drupal_anonymous_user();
+    foreach ($items as &$item) {
+      dpm($item);
+      foreach ($paragraphs_fields as $paragraphs_field) {
+        if (isset($item->{$item->item_type}->{$paragraphs_field})) {
+          try {
+            $field_array = field_view_field($item->item_type, $item->{$item->item_type}, $paragraphs_field);
+            $markup = render($field_array);
+            $item->paragraph_html = strip_tags($markup);
+            // Get label from promos and add it to person title.
+            preg_match_all('/<h3 class="promo__heading">(.*?)<\/h3>/', $markup, $matches);
+            if ($matches[1]) {
+              $item->paragraph_title = implode('', $matches[1]);
+            }
+          }
+          catch (Exception $e) {
+            $item->paragraph_title = NULL;
+            $item->paragraph_html = NULL;
+          }
+          break;
+        }
+      }
+    }
+
+
+```
+
 
 # installing module in command line drupal 7
 
