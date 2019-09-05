@@ -30,6 +30,8 @@ to try to solve the issue I had to identify (**path** `structure > paragraph bun
 - how can I find the call back function for that index ?
 - why when i add the paragraph field to the function, I don't need to tick/ include it in the UI?
 
+[Better Search Results with Solr and Drupal 7](https://www.youtube.com/watch?v=n1IlS_CGpH4)
+
 # Solr set up
 to check details for solr etc this is the place to go, click solr, open
 
