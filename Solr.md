@@ -24,6 +24,12 @@ to try to solve the issue I had to identify the paragraph type that was actually
     $paragraphs_fields = array('field_paragraphs_content', 'field_sections', 'field_grantholder_institution');
 
 ```
+
+# Questions
+- why is funded project index not being used any more ?
+- how can I find the call back function for that index ?
+- why when i add the paragraph field to the function, I don't need to tick/ include it in the UI?
+
 # Solr set up
 to check details for solr etc this is the place to go, click solr, open
 
