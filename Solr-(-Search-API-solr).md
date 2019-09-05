@@ -17,7 +17,7 @@ adds the fields within a paragraph to the index.
 
 the values (paragraph types) that were being passed into the array within the function were `field_paragraphs_content` which generates x amount of fields, `field_sections` which generates x amount of fields however it seems as though these were linked to the whole site except the content in the 'Find Grants Awarded' page.
 
-to try to solve the issue I had to identify the paragraph type that was actually being used in that page and pass the machine name in as a value `field_grantholder_institution` 
+to try to solve the issue I had to identify (**path** `structure > paragraph bundles`) the paragraph type that was actually being used in that page and pass the machine name in as a value `field_grantholder_institution` 
 
 ```
   public function alterItems(array &$items) {
