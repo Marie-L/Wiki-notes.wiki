@@ -1,50 +1,25 @@
 Everything Drupal!!
 
-
 # debugging indexing using solar
 
-discovery : how are the fields indexed ?
+**problem:** the search isn't picking up certain keywords in 'Find Grants Awarded' page. 
 
-using a call back function to 'extend' the search API (Search API Solr)
+**Solution :** the content is in the database, it's just not being located correctly. This is an indexing problem.
 
-within i is a function called `alterItems`
- and here is where the paragraph fields in an array.
+which index is 'Find Grants Awarded' using ? : previously it was Funded project index, now it's the multi entity index - why is funded project index being phased out ?.....ask annika & dipak
+
+The index is populated with a long list of fields, where are they coming from? 
+Solr needs to be configured to include fields for each index. The function `public function alterItems(array &$items)` located ->
+`/corporate/www/sites/all/modules/custom/corp_search/includes/callback_paragraph_view.inc`
+adds the fields within a paragraph to the index.
+
+the values (paragraph types) that were being passed into the array within the function were `field_paragraphs_content` which generates x amount of fields, `field_sections` which generates x amount of fields - however it seems as though these were linked to the whole site except the content in the 'Find Grants Awarded' page.
+
+to try to solve the issue I had to identify the paragraph type that was actually being used in that page and pass the machine name in as a value `field_grantholder_institution` 
+
 ```
-class CorpSearchParagraphAdd extends SearchApiAbstractAlterCallback {
-
   public function alterItems(array &$items) {
     $paragraphs_fields = array('field_paragraphs_content', 'field_sections', 'field_grantholder_institution');
-
-//    // Prevent session information from being saved while indexing.
-//    drupal_save_session(FALSE);
-
-    // Force the current user to anonymous to prevent access bypass in search
-    // indexes.
-//    $original_user = $GLOBALS['user'];
-//    $GLOBALS['user'] = drupal_anonymous_user();
-    foreach ($items as &$item) {
-      dpm($item);
-      foreach ($paragraphs_fields as $paragraphs_field) {
-        if (isset($item->{$item->item_type}->{$paragraphs_field})) {
-          try {
-            $field_array = field_view_field($item->item_type, $item->{$item->item_type}, $paragraphs_field);
-            $markup = render($field_array);
-            $item->paragraph_html = strip_tags($markup);
-            // Get label from promos and add it to person title.
-            preg_match_all('/<h3 class="promo__heading">(.*?)<\/h3>/', $markup, $matches);
-            if ($matches[1]) {
-              $item->paragraph_title = implode('', $matches[1]);
-            }
-          }
-          catch (Exception $e) {
-            $item->paragraph_title = NULL;
-            $item->paragraph_html = NULL;
-          }
-          break;
-        }
-      }
-    }
-
 
 ```
 
