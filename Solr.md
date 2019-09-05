@@ -24,7 +24,7 @@ to try to solve the issue I had to identify the paragraph type that was actually
     $paragraphs_fields = array('field_paragraphs_content', 'field_sections', 'field_grantholder_institution');
 
 ```
-
+# Solr set up
 to check details for solr etc this is the place to go, click solr, open
 
 to update solr, go to the drupal UI > configuration > search and meta data > Search API > Corporate prod (0verridden)
