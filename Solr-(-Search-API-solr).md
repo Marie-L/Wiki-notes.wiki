@@ -32,6 +32,8 @@ to try to solve the issue I had to identify (**path** `structure > paragraph bun
 
 and set type to `full text`
 
+- find `node:field_related_scheme:title` and change type from `string` to `full text`
+
 # Questions
 - why is funded project index not being used any more ?
 - how can I find the call back function for that index ?
