@@ -25,6 +25,13 @@ to try to solve the issue I had to identify (**path** `structure > paragraph bun
 
 ```
 
+**correction** - in the UI should include
+
+- `taxonomy_term:field_grantholder_firstname`
+- `taxonomy_term:field_grantholder_lastname`
+
+and set type to `full text`
+
 # Questions
 - why is funded project index not being used any more ?
 - how can I find the call back function for that index ?
