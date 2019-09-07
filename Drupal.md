@@ -7,6 +7,8 @@ Everything Drupal!!
 1. go to **view** 
 1. and then click **create new feature**
 
+> The feature you downloaded works like a module so upload the folder you downloaded into sites/all/modules/features, go to you module page and enable it.
+
 
 
 # debugging indexing using solar
