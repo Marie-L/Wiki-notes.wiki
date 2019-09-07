@@ -1,6 +1,11 @@
 Everything Drupal!!
 # exporting a feature
-
+1. Go to **features** 
+1. then click the type of of content so for example **Entity - Node, Entity - Paragraph**... 
+1. and then got to then check the **state**, look for your page (**landing page** for example) click it
+1. and see it's been **overidden** then select this
+1. go to **view** 
+1. and then click **create new feature**
 
 
 
